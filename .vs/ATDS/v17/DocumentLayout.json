@@ -1,24 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Source\\ATDS\\ATDS\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|c:\\source\\atds\\atds\\src\\atds.infrastructure\\data\\atdsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|solutionrelative:src\\atds.infrastructure\\data\\atdsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|c:\\source\\atds\\atds\\src\\atds.infrastructure\\services\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|solutionrelative:src\\atds.infrastructure\\services\\auditrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|c:\\source\\atds\\atds\\src\\atds.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|solutionrelative:src\\atds.infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|c:\\source\\atds\\atds\\src\\atds.infrastructure\\atds.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9D268919-8EAA-46CB-9A48-F3EC75EF5DF4}|src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj|solutionrelative:src\\atds.infrastructure\\atds.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -26,56 +9,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": -1,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AuditRepository.cs",
-              "DocumentMoniker": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Services\\AuditRepository.cs",
-              "RelativeDocumentMoniker": "src\\ATDS.Infrastructure\\Services\\AuditRepository.cs",
-              "ToolTip": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Services\\AuditRepository.cs",
-              "RelativeToolTip": "src\\ATDS.Infrastructure\\Services\\AuditRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T19:12:47.503Z"
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AtdsDbContext.cs",
-              "DocumentMoniker": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Data\\AtdsDbContext.cs",
-              "RelativeDocumentMoniker": "src\\ATDS.Infrastructure\\Data\\AtdsDbContext.cs",
-              "ToolTip": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Data\\AtdsDbContext.cs",
-              "RelativeToolTip": "src\\ATDS.Infrastructure\\Data\\AtdsDbContext.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAAAwwIMAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T19:04:55.863Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "src\\ATDS.Infrastructure\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\Services\\AuthService.cs",
-              "RelativeToolTip": "src\\ATDS.Infrastructure\\Services\\AuthService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T18:40:13.673Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ATDS.Infrastructure.csproj",
-              "DocumentMoniker": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj",
-              "ToolTip": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj",
-              "RelativeToolTip": "src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-16T18:39:51.173Z"
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             }
           ]
         }

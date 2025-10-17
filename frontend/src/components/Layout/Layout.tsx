@@ -1,226 +1,130 @@
 import React, { useState } from 'react';
-import {
-  Box,
-  Drawer,
-  AppBar,
-  Toolbar,
-  List,
-  Typography,
-  Divider,
-  IconButton,
-  ListItem,
-  ListItemButton,
-  ListItemIcon,
-  ListItemText,
-  Avatar,
-  Menu,
-  MenuItem,
-  useTheme,
-  useMediaQuery,
-} from '@mui/material';
-import {
-  Menu as MenuIcon,
-  Dashboard as DashboardIcon,
-  AccessTime as AttendanceIcon,
-  People as PeopleIcon,
-  AccountBalance as PayrollIcon,
-  Assessment as ReportsIcon,
-  Settings as SettingsIcon,
-  Logout as LogoutIcon,
-  AccountCircle as AccountIcon,
-} from '@mui/icons-material';
+import { useDispatch } from 'react-redux';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { useDispatch, useSelector } from 'react-redux';
-import { AppDispatch, RootState } from '../../store/store';
-import { logoutAsync } from '../../store/slices/authSlice';
-
-const drawerWidth = 240;
-
-const menuItems = [
-  { text: 'داشبورد', icon: <DashboardIcon />, path: '/dashboard' },
-  { text: 'ثبت ورود/خروج', icon: <AttendanceIcon />, path: '/attendance' },
-  { text: 'کارمندان', icon: <PeopleIcon />, path: '/employees' },
-  { text: 'حقوق و دستمزد', icon: <PayrollIcon />, path: '/payroll' },
-  { text: 'گزارش‌ها', icon: <ReportsIcon />, path: '/reports' },
-  { text: 'تنظیمات', icon: <SettingsIcon />, path: '/settings' },
-];
+import { Container, Row, Col, Navbar, Nav, NavDropdown, Button, Offcanvas } from 'react-bootstrap';
+import { logoutAsync } from '../../store/slices/authSlice.ts';
+import { AppDispatch } from '../../store/store.ts';
 
 interface LayoutProps {
   children: React.ReactNode;
 }
 
 const Layout: React.FC<LayoutProps> = ({ children }) => {
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down('md'));
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
-  
+  const [showSidebar, setShowSidebar] = useState(false);
+  const dispatch = useDispatch<AppDispatch>();
   const navigate = useNavigate();
   const location = useLocation();
-  const dispatch = useDispatch<AppDispatch>();
-  const { user } = useSelector((state: RootState) => state.auth);
-
-  const handleDrawerToggle = () => {
-    setMobileOpen(!mobileOpen);
-  };
-
-  const handleMenuOpen = (event: React.MouseEvent<HTMLElement>) => {
-    setAnchorEl(event.currentTarget);
-  };
-
-  const handleMenuClose = () => {
-    setAnchorEl(null);
-  };
 
   const handleLogout = () => {
     dispatch(logoutAsync());
-    handleMenuClose();
   };
 
   const handleNavigation = (path: string) => {
     navigate(path);
-    if (isMobile) {
-      setMobileOpen(false);
-    }
+    setShowSidebar(false);
   };
 
-  const drawer = (
-    <div>
-      <Toolbar>
-        <Typography variant="h6" noWrap component="div" sx={{ fontWeight: 'bold' }}>
-          سیستم ATDS
-        </Typography>
-      </Toolbar>
-      <Divider />
-      <List>
-        {menuItems.map((item) => (
-          <ListItem key={item.text} disablePadding>
-            <ListItemButton
-              selected={location.pathname === item.path}
-              onClick={() => handleNavigation(item.path)}
-            >
-              <ListItemIcon>{item.icon}</ListItemIcon>
-              <ListItemText primary={item.text} />
-            </ListItemButton>
-          </ListItem>
-        ))}
-      </List>
-    </div>
-  );
+  const sidebarItems = [
+    { path: '/dashboard', icon: '📊', text: 'داشبورد' },
+    { path: '/employees', icon: '👥', text: 'کارمندان' },
+    { path: '/attendance', icon: '⏰', text: 'حضور و غیاب' },
+    { path: '/payroll', icon: '💰', text: 'حقوق و دستمزد' },
+    { path: '/reports', icon: '📈', text: 'گزارش‌ها' },
+    { path: '/settings', icon: '⚙️', text: 'تنظیمات' },
+  ];
 
   return (
-    <Box sx={{ display: 'flex' }}>
-      <AppBar
-        position="fixed"
-        sx={{
-          width: { md: `calc(100% - ${drawerWidth}px)` },
-          ml: { md: `${drawerWidth}px` },
-        }}
-      >
-        <Toolbar>
-          <IconButton
-            color="inherit"
-            aria-label="open drawer"
-            edge="start"
-            onClick={handleDrawerToggle}
-            sx={{ mr: 2, display: { md: 'none' } }}
-          >
-            <MenuIcon />
-          </IconButton>
-          <Typography variant="h6" noWrap component="div" sx={{ flexGrow: 1 }}>
-            {menuItems.find(item => item.path === location.pathname)?.text || 'سیستم ATDS'}
-          </Typography>
-          <IconButton
-            size="large"
-            aria-label="account of current user"
-            aria-controls="menu-appbar"
-            aria-haspopup="true"
-            onClick={handleMenuOpen}
-            color="inherit"
-          >
-            <Avatar sx={{ width: 32, height: 32 }}>
-              <AccountIcon />
-            </Avatar>
-          </IconButton>
-          <Menu
-            id="menu-appbar"
-            anchorEl={anchorEl}
-            anchorOrigin={{
-              vertical: 'top',
-              horizontal: 'right',
-            }}
-            keepMounted
-            transformOrigin={{
-              vertical: 'top',
-              horizontal: 'right',
-            }}
-            open={Boolean(anchorEl)}
-            onClose={handleMenuClose}
-          >
-            <MenuItem disabled>
-              <Typography variant="body2">
-                {user?.firstName && user?.lastName 
-                  ? `${user.firstName} ${user.lastName}`
-                  : user?.username}
-              </Typography>
-            </MenuItem>
-            <MenuItem disabled>
-              <Typography variant="caption" color="text.secondary">
-                {user?.role}
-              </Typography>
-            </MenuItem>
-            <Divider />
-            <MenuItem onClick={handleLogout}>
-              <ListItemIcon>
-                <LogoutIcon fontSize="small" />
-              </ListItemIcon>
-              <ListItemText>خروج</ListItemText>
-            </MenuItem>
-          </Menu>
-        </Toolbar>
-      </AppBar>
-      <Box
-        component="nav"
-        sx={{ width: { md: drawerWidth }, flexShrink: { md: 0 } }}
-        aria-label="mailbox folders"
-      >
-        <Drawer
-          variant="temporary"
-          open={mobileOpen}
-          onClose={handleDrawerToggle}
-          ModalProps={{
-            keepMounted: true,
-          }}
-          sx={{
-            display: { xs: 'block', md: 'none' },
-            '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
-          }}
-        >
-          {drawer}
-        </Drawer>
-        <Drawer
-          variant="permanent"
-          sx={{
-            display: { xs: 'none', md: 'block' },
-            '& .MuiDrawer-paper': { boxSizing: 'border-box', width: drawerWidth },
-          }}
-          open
-        >
-          {drawer}
-        </Drawer>
-      </Box>
-      <Box
-        component="main"
-        sx={{
-          flexGrow: 1,
-          p: 3,
-          width: { md: `calc(100% - ${drawerWidth}px)` },
-        }}
-      >
-        <Toolbar />
-        {children}
-      </Box>
-    </Box>
+    <div className="d-flex">
+      {/* Sidebar */}
+      <div className="sidebar d-none d-md-block" style={{ width: '250px' }}>
+        <div className="p-3">
+          <h4 className="text-white mb-4">ATDS</h4>
+          <Nav className="flex-column">
+            {sidebarItems.map((item, index) => (
+              <Nav.Link
+                key={index}
+                onClick={() => handleNavigation(item.path)}
+                className={`text-white mb-2 ${location.pathname === item.path ? 'active' : ''}`}
+                style={{ 
+                  borderRadius: '8px',
+                  cursor: 'pointer',
+                  backgroundColor: location.pathname === item.path ? '#3498db' : 'transparent'
+                }}
+              >
+                <span className="me-2">{item.icon}</span>
+                {item.text}
+              </Nav.Link>
+            ))}
+          </Nav>
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <div className="flex-grow-1">
+        {/* Top Navigation */}
+        <Navbar bg="white" expand="md" className="shadow-sm">
+          <Container fluid>
+            <Button
+              variant="outline-secondary"
+              className="d-md-none me-2"
+              onClick={() => setShowSidebar(true)}
+            >
+              ☰
+            </Button>
+            
+            <Navbar.Brand 
+              onClick={() => handleNavigation('/dashboard')} 
+              className="fw-bold"
+              style={{ cursor: 'pointer' }}
+            >
+              سیستم مدیریت حضور و غیاب
+            </Navbar.Brand>
+
+            <Navbar.Toggle />
+            <Navbar.Collapse className="justify-content-end">
+              <Nav>
+                <NavDropdown title="👤 ادمین" id="user-dropdown" align="end">
+                  <NavDropdown.Item onClick={() => handleNavigation('/settings')}>
+                    ⚙️ تنظیمات
+                  </NavDropdown.Item>
+                  <NavDropdown.Divider />
+                  <NavDropdown.Item onClick={handleLogout}>
+                    🚪 خروج
+                  </NavDropdown.Item>
+                </NavDropdown>
+              </Nav>
+            </Navbar.Collapse>
+          </Container>
+        </Navbar>
+
+        {/* Page Content */}
+        <main className="p-4">
+          {children}
+        </main>
+      </div>
+
+      {/* Mobile Sidebar */}
+      <Offcanvas show={showSidebar} onHide={() => setShowSidebar(false)} placement="start">
+        <Offcanvas.Header closeButton>
+          <Offcanvas.Title>ATDS</Offcanvas.Title>
+        </Offcanvas.Header>
+        <Offcanvas.Body>
+          <Nav className="flex-column">
+            {sidebarItems.map((item, index) => (
+              <Nav.Link
+                key={index}
+                onClick={() => handleNavigation(item.path)}
+                className={`mb-2 ${location.pathname === item.path ? 'active' : ''}`}
+                style={{ cursor: 'pointer' }}
+              >
+                <span className="me-2">{item.icon}</span>
+                {item.text}
+              </Nav.Link>
+            ))}
+          </Nav>
+        </Offcanvas.Body>
+      </Offcanvas>
+    </div>
   );
 };
 

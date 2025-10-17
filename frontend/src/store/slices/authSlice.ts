@@ -1,6 +1,6 @@
 import { createSlice, createAsyncThunk, PayloadAction } from '@reduxjs/toolkit';
-import { AuthResultDto, LoginDto, UserDto } from '../../types/api';
-import { authApi } from '../../services/api';
+import { AuthResultDto, LoginDto, UserDto } from '../../types/api.ts';
+import { authApi } from '../../services/api.ts';
 
 interface AuthState {
   user: UserDto | null;

@@ -1,0 +1,977 @@
+2025-10-17 03:43:55.744 +03:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-17 03:43:56.010 +03:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-17 03:43:56.665 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+2025-10-17 03:43:56.665 +03:30 [DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+2025-10-17 03:43:56.666 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-17 03:43:56.666 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+2025-10-17 03:43:56.666 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+2025-10-17 03:43:56.666 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+2025-10-17 03:43:56.666 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-17 03:43:56.877 +03:30 [WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-17 03:43:56.878 +03:30 [WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-17 03:43:56.879 +03:30 [WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-17 03:43:56.880 +03:30 [WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-17 03:43:57.033 +03:30 [DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None
+2025-10-17 03:43:57.043 +03:30 [DBG] Creating DbConnection.
+2025-10-17 03:43:57.084 +03:30 [DBG] Created DbConnection. (39ms).
+2025-10-17 03:43:57.088 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.292 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.297 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-17 03:43:57.304 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (4ms).
+2025-10-17 03:43:57.306 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (10ms).
+2025-10-17 03:43:57.312 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-17 03:43:57.347 +03:30 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-17 03:43:57.350 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.359 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (6ms).
+2025-10-17 03:43:57.362 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-17 03:43:57.362 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-17 03:43:57.362 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-17 03:43:57.362 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.363 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.364 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-17 03:43:57.385 +03:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-17 03:43:57.385 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.386 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.400 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.403 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.406 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-17 03:43:57.406 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-17 03:43:57.406 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-17 03:43:57.407 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-17 03:43:57.433 +03:30 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-17 03:43:57.437 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.438 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.445 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-17 03:43:57.446 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-17 03:43:57.446 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-17 03:43:57.446 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.446 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.447 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-17 03:43:57.476 +03:30 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-17 03:43:57.477 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.477 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.545 +03:30 [DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()'
+2025-10-17 03:43:57.729 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Stores AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.774 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.775 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.775 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.775 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.775 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.776 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.779 +03:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.793 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.794 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 13ms reading results.
+2025-10-17 03:43:57.795 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.795 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.796 +03:30 [DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()'
+2025-10-17 03:43:57.800 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Shifts AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.800 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.801 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.801 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.801 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.801 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.801 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.803 +03:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.803 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.804 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 0ms reading results.
+2025-10-17 03:43:57.804 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.805 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.806 +03:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()'
+2025-10-17 03:43:57.810 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE Not(u.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.810 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.811 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.811 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.811 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.811 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.811 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.813 +03:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.813 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.813 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 0ms reading results.
+2025-10-17 03:43:57.814 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.814 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.815 +03:30 [DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()'
+2025-10-17 03:43:57.818 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Employees AS e
+                WHERE Not(e.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.819 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.820 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.820 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.820 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.821 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.821 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.823 +03:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.824 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.824 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 0ms reading results.
+2025-10-17 03:43:57.825 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.825 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.826 +03:30 [DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()'
+2025-10-17 03:43:57.830 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM PaymentScheduleRules AS p
+                WHERE Not(p.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.831 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.831 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.831 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.831 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.831 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.832 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.840 +03:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.840 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.840 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 0ms reading results.
+2025-10-17 03:43:57.841 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.841 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.841 +03:30 [DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()'
+2025-10-17 03:43:57.847 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM AttendanceRecords AS a
+                WHERE Not(a.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-17 03:43:57.847 +03:30 [DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.848 +03:30 [DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.849 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-17 03:43:57.849 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.849 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-17 03:43:57.849 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.851 +03:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-17 03:43:57.852 +03:30 [DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.852 +03:30 [DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 0ms reading results.
+2025-10-17 03:43:57.853 +03:30 [DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.853 +03:30 [DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (0ms).
+2025-10-17 03:43:57.855 +03:30 [DBG] 'AtdsDbContext' disposed.
+2025-10-17 03:43:57.859 +03:30 [DBG] Disposing connection to database 'ATDS' on server 'DBTEST\SQL2017'.
+2025-10-17 03:43:57.861 +03:30 [DBG] Disposed connection to database '' on server '' (1ms).
+2025-10-17 03:43:57.862 +03:30 [INF] Starting ATDS API
+2025-10-17 03:43:57.870 +03:30 [DBG] Hosting starting
+2025-10-17 03:43:57.890 +03:30 [INF] User profile is available. Using 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-17 03:43:57.898 +03:30 [DBG] Reading data from file 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys\key-a5e5e12b-6292-40ad-ad32-328b27d13461.xml'.
+2025-10-17 03:43:57.905 +03:30 [DBG] Found key {a5e5e12b-6292-40ad-ad32-328b27d13461}.
+2025-10-17 03:43:57.914 +03:30 [DBG] Considering key {a5e5e12b-6292-40ad-ad32-328b27d13461} with expiration date 2025-12-31 07:43:06Z as default key.
+2025-10-17 03:43:57.918 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-17 03:43:57.918 +03:30 [DBG] Decrypting secret element using Windows DPAPI.
+2025-10-17 03:43:57.921 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-17 03:43:57.922 +03:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2025-10-17 03:43:57.923 +03:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2025-10-17 03:43:57.925 +03:30 [DBG] Using key {a5e5e12b-6292-40ad-ad32-328b27d13461} as the default key.
+2025-10-17 03:43:57.925 +03:30 [DBG] Key ring with default key {a5e5e12b-6292-40ad-ad32-328b27d13461} was loaded during application startup.
+2025-10-17 03:43:58.038 +03:30 [INF] Now listening on: https://localhost:53319
+2025-10-17 03:43:58.038 +03:30 [INF] Now listening on: http://localhost:53320
+2025-10-17 03:43:58.039 +03:30 [DBG] Loaded hosting startup assembly ATDS.API
+2025-10-17 03:43:58.039 +03:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-17 03:43:58.039 +03:30 [INF] Hosting environment: Development
+2025-10-17 03:43:58.039 +03:30 [INF] Content root path: C:\Source\ATDS\ATDS\src\ATDS.API
+2025-10-17 03:43:58.039 +03:30 [DBG] Hosting started
+2025-10-17 03:44:16.892 +03:30 [DBG] Connection id "0HNGD28E54MI3" accepted.
+2025-10-17 03:44:16.893 +03:30 [DBG] Connection id "0HNGD28E54MI3" started.
+2025-10-17 03:44:16.979 +03:30 [DBG] Connection 0HNGD28E54MI3 established using the following protocol: "Tls13"
+2025-10-17 03:44:17.020 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/favicon.ico - null null
+2025-10-17 03:44:17.021 +03:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-10-17 03:44:17.048 +03:30 [DBG] No candidates found for the request path '/favicon.ico'
+2025-10-17 03:44:17.049 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:44:17.066 +03:30 [DBG] The request path  does not match the path filter
+2025-10-17 03:44:17.092 +03:30 [DBG] Connection id "0HNGD28E54MI4" accepted.
+2025-10-17 03:44:17.092 +03:30 [DBG] Connection id "0HNGD28E54MI4" started.
+2025-10-17 03:44:17.100 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-17 03:44:17.104 +03:30 [DBG] Connection 0HNGD28E54MI4 established using the following protocol: "Tls13"
+2025-10-17 03:44:17.106 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/manifest.json - null null
+2025-10-17 03:44:17.107 +03:30 [DBG] No candidates found for the request path '/manifest.json'
+2025-10-17 03:44:17.107 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:44:17.109 +03:30 [DBG] The request path  does not match the path filter
+2025-10-17 03:44:17.112 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-17 03:44:17.117 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/favicon.ico - 404 0 null 99.8928ms
+2025-10-17 03:44:17.117 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/manifest.json - 404 0 null 10.8748ms
+2025-10-17 03:44:17.120 +03:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/favicon.ico, Response status code: 404
+2025-10-17 03:44:17.120 +03:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/manifest.json, Response status code: 404
+2025-10-17 03:44:17.122 +03:30 [DBG] Connection id "0HNGD28E54MI4" disconnecting.
+2025-10-17 03:44:17.122 +03:30 [DBG] Connection id "0HNGD28E54MI3" disconnecting.
+2025-10-17 03:44:17.122 +03:30 [DBG] Connection id "0HNGD28E54MI3" received FIN.
+2025-10-17 03:44:17.125 +03:30 [DBG] Connection id "0HNGD28E54MI3" stopped.
+2025-10-17 03:44:17.125 +03:30 [DBG] Connection id "0HNGD28E54MI4" stopped.
+2025-10-17 03:44:17.126 +03:30 [DBG] Connection id "0HNGD28E54MI3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-17 03:44:17.126 +03:30 [DBG] Connection id "0HNGD28E54MI4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-17 03:44:29.247 +03:30 [DBG] Connection id "0HNGD28E54MI5" accepted.
+2025-10-17 03:44:29.247 +03:30 [DBG] Connection id "0HNGD28E54MI5" started.
+2025-10-17 03:44:29.274 +03:30 [DBG] Connection 0HNGD28E54MI5 established using the following protocol: "Tls13"
+2025-10-17 03:44:29.275 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/ - null null
+2025-10-17 03:44:29.280 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-17 03:44:29.281 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-17 03:44:29.284 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-17 03:44:29.287 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-17 03:44:29.289 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-17 03:44:29.292 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-17 03:44:29.292 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-17 03:44:29.293 +03:30 [DBG] Connection id "0HNGD28E54MI5" completed keep alive response.
+2025-10-17 03:44:29.293 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/ - 302 0 null 17.7268ms
+2025-10-17 03:44:29.298 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null
+2025-10-17 03:44:29.298 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-17 03:44:29.299 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:44:29.300 +03:30 [DBG] Connection id "0HNGD28E54MI5" completed keep alive response.
+2025-10-17 03:44:29.300 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 1.8285ms
+2025-10-17 03:44:29.301 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null
+2025-10-17 03:44:29.301 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-17 03:44:29.302 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:44:29.387 +03:30 [DBG] Connection id "0HNGD28E54MI5" completed keep alive response.
+2025-10-17 03:44:29.388 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 86.7652ms
+2025-10-17 03:44:29.732 +03:30 [DBG] Connection id "0HNGD28E54MI5" reset.
+2025-10-17 03:44:29.733 +03:30 [DBG] Connection id "0HNGD28E54MI5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-17 03:44:29.733 +03:30 [DBG] Connection id "0HNGD28E54MI5" disconnecting.
+2025-10-17 03:44:29.737 +03:30 [DBG] Connection id "0HNGD28E54MI5" stopped.
+2025-10-17 03:51:46.609 +03:30 [DBG] Connection id "0HNGD28E54MI6" accepted.
+2025-10-17 03:51:46.616 +03:30 [DBG] Connection id "0HNGD28E54MI6" started.
+2025-10-17 03:51:46.660 +03:30 [DBG] Connection 0HNGD28E54MI6 established using the following protocol: "Tls13"
+2025-10-17 03:51:46.677 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/manifest.json - null null
+2025-10-17 03:51:46.680 +03:30 [DBG] No candidates found for the request path '/manifest.json'
+2025-10-17 03:51:46.680 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:51:46.688 +03:30 [DBG] The request path  does not match the path filter
+2025-10-17 03:51:46.696 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-17 03:51:46.704 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/manifest.json - 404 0 null 27.5603ms
+2025-10-17 03:51:46.706 +03:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/manifest.json, Response status code: 404
+2025-10-17 03:51:46.707 +03:30 [DBG] Connection id "0HNGD28E54MI6" disconnecting.
+2025-10-17 03:51:46.707 +03:30 [DBG] Connection id "0HNGD28E54MI6" stopped.
+2025-10-17 03:51:46.708 +03:30 [DBG] Connection id "0HNGD28E54MI6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-17 03:58:37.031 +03:30 [DBG] Connection id "0HNGD28E54MI7" accepted.
+2025-10-17 03:58:37.033 +03:30 [DBG] Connection id "0HNGD28E54MI7" started.
+2025-10-17 03:58:37.043 +03:30 [DBG] Connection 0HNGD28E54MI7 established using the following protocol: "Tls13"
+2025-10-17 03:58:37.046 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/manifest.json - null null
+2025-10-17 03:58:37.046 +03:30 [DBG] No candidates found for the request path '/manifest.json'
+2025-10-17 03:58:37.046 +03:30 [DBG] Request did not match any endpoints
+2025-10-17 03:58:37.047 +03:30 [DBG] The request path  does not match the path filter
+2025-10-17 03:58:37.050 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-17 03:58:37.053 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/manifest.json - 404 0 null 7.0979ms
+2025-10-17 03:58:37.053 +03:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/manifest.json, Response status code: 404
+2025-10-17 03:58:37.053 +03:30 [DBG] Connection id "0HNGD28E54MI7" disconnecting.
+2025-10-17 03:58:37.054 +03:30 [DBG] Connection id "0HNGD28E54MI7" stopped.
+2025-10-17 03:58:37.054 +03:30 [DBG] Connection id "0HNGD28E54MI7" sending FIN because: "The Socket transport's send loop completed gracefully."
+[2025-10-17 04:05:11.920 +03:30 DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"] {"EventId":{"Id":12,"Name":"RegisteredModelBinderProviders"},"SourceContext":"Microsoft.AspNetCore.Mvc.ModelBinding.ModelBinderFactory"}
+[2025-10-17 04:05:12.323 +03:30 DBG] An 'IServiceProvider' was created for internal use by Entity Framework. {"EventId":{"Id":10401,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ServiceProviderCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-17 04:05:12.980 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:12.991 +03:30 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.006 +03:30 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.028 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.039 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.052 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.065 +03:30 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-17 04:05:13.290 +03:30 WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-17 04:05:13.300 +03:30 WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-17 04:05:13.311 +03:30 WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-17 04:05:13.322 +03:30 WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-17 04:05:13.504 +03:30 DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None {"EventId":{"Id":10403,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ContextInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-17 04:05:13.554 +03:30 DBG] Creating DbConnection. {"EventId":{"Id":20005,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:13.619 +03:30 DBG] Created DbConnection. (62ms). {"EventId":{"Id":20006,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:13.633 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.120 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.143 +03:30 DBG] Creating DbCommand for 'ExecuteNonQuery'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.167 +03:30 DBG] Created DbCommand for 'ExecuteNonQuery' (15ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.180 +03:30 DBG] Initialized DbCommand for 'ExecuteNonQuery' (37ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.200 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.249 +03:30 INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.270 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.294 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (21ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.313 +03:30 DBG] Creating DbCommand for 'ExecuteScalar'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.321 +03:30 DBG] Created DbCommand for 'ExecuteScalar' (8ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.331 +03:30 DBG] Initialized DbCommand for 'ExecuteScalar' (17ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.339 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.349 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.360 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.396 +03:30 INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.414 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.425 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (10ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.484 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.500 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.513 +03:30 DBG] Creating DbCommand for 'ExecuteNonQuery'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.524 +03:30 DBG] Created DbCommand for 'ExecuteNonQuery' (10ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.536 +03:30 DBG] Initialized DbCommand for 'ExecuteNonQuery' (23ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.548 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.581 +03:30 INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.602 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.612 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (10ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.630 +03:30 DBG] Creating DbCommand for 'ExecuteScalar'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.640 +03:30 DBG] Created DbCommand for 'ExecuteScalar' (9ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.649 +03:30 DBG] Initialized DbCommand for 'ExecuteScalar' (18ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.659 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.675 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.691 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.743 +03:30 INF] Executed DbCommand (53ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:14.765 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.774 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (8ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:14.855 +03:30 DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.073 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Stores AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.135 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.225 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.236 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.248 +03:30 DBG] Created DbCommand for 'ExecuteReader' (11ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.256 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (20ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.270 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.287 +03:30 INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.321 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.337 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 29ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.354 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.364 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (9ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.375 +03:30 DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.389 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Shifts AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.403 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.414 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.426 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.438 +03:30 DBG] Created DbCommand for 'ExecuteReader' (12ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.451 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (24ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.464 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.478 +03:30 INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.490 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.505 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 14ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.523 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.539 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (15ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.555 +03:30 DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.573 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE Not(u.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.586 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.604 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.617 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.627 +03:30 DBG] Created DbCommand for 'ExecuteReader' (10ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.638 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (21ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.648 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.669 +03:30 INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.683 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.696 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 13ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.709 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.719 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (9ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.730 +03:30 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.759 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Employees AS e
+                WHERE Not(e.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.775 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.785 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.795 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.802 +03:30 DBG] Created DbCommand for 'ExecuteReader' (7ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.811 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (16ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.824 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.840 +03:30 INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.855 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.865 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 9ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.881 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.895 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (14ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.904 +03:30 DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.915 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM PaymentScheduleRules AS p
+                WHERE Not(p.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:15.924 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.932 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:15.945 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.954 +03:30 DBG] Created DbCommand for 'ExecuteReader' (9ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.964 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (19ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.972 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.984 +03:30 INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:15.996 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.008 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 11ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.019 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.028 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (9ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.038 +03:30 DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:16.050 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM AttendanceRecords AS a
+                WHERE Not(a.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-17 04:05:16.059 +03:30 DBG] Opening connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.067 +03:30 DBG] Opened connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.075 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.083 +03:30 DBG] Created DbCommand for 'ExecuteReader' (8ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.092 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (17ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.102 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.111 +03:30 INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.121 +03:30 DBG] Closing data reader to 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.131 +03:30 DBG] A data reader for 'ATDS' on server 'DBTEST\SQL2017' is being disposed after spending 10ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-17 04:05:16.139 +03:30 DBG] Closing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.147 +03:30 DBG] Closed connection to database 'ATDS' on server 'DBTEST\SQL2017' (7ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.158 +03:30 DBG] 'AtdsDbContext' disposed. {"EventId":{"Id":10407,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ContextDisposed"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-17 04:05:16.167 +03:30 DBG] Disposing connection to database 'ATDS' on server 'DBTEST\SQL2017'. {"EventId":{"Id":20007,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.175 +03:30 DBG] Disposed connection to database '' on server '' (8ms). {"EventId":{"Id":20008,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionDisposed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-17 04:05:16.187 +03:30 INF] Starting ATDS API {}
+[2025-10-17 04:05:16.195 +03:30 DBG] Hosting starting {"EventId":{"Id":1,"Name":"Starting"},"SourceContext":"Microsoft.Extensions.Hosting.Internal.Host"}
+[2025-10-17 04:05:16.238 +03:30 INF] User profile is available. Using 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. {"EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[2025-10-17 04:05:16.258 +03:30 DBG] Reading data from file 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys\key-a5e5e12b-6292-40ad-ad32-328b27d13461.xml'. {"EventId":{"Id":37,"Name":"ReadingDataFromFile"},"SourceContext":"Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository"}
+[2025-10-17 04:05:16.276 +03:30 DBG] Found key {a5e5e12b-6292-40ad-ad32-328b27d13461}. {"EventId":{"Id":18,"Name":"FoundKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[2025-10-17 04:05:16.301 +03:30 DBG] Considering key {a5e5e12b-6292-40ad-ad32-328b27d13461} with expiration date 2025-12-31 07:43:06Z as default key. {"EventId":{"Id":13,"Name":"ConsideringKeyWithExpirationDateAsDefaultKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+[2025-10-17 04:05:16.317 +03:30 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 {"SourceContext":"Microsoft.AspNetCore.DataProtection.TypeForwardingActivator"}
+[2025-10-17 04:05:16.322 +03:30 DBG] Decrypting secret element using Windows DPAPI. {"EventId":{"Id":51,"Name":"DecryptingSecretElementUsingWindowsDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor"}
+[2025-10-17 04:05:16.329 +03:30 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 {"SourceContext":"Microsoft.AspNetCore.DataProtection.TypeForwardingActivator"}
+[2025-10-17 04:05:16.335 +03:30 DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC. {"EventId":{"Id":4,"Name":"OpeningCNGAlgorithmFromProviderWithChainingModeCBC"},"SourceContext":"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory"}
+[2025-10-17 04:05:16.344 +03:30 DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC. {"EventId":{"Id":3,"Name":"OpeningCNGAlgorithmFromProviderWithHMAC"},"SourceContext":"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory"}
+[2025-10-17 04:05:16.355 +03:30 DBG] Using key {a5e5e12b-6292-40ad-ad32-328b27d13461} as the default key. {"EventId":{"Id":2,"Name":"UsingKeyAsDefaultKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingProvider"}
+[2025-10-17 04:05:16.364 +03:30 DBG] Key ring with default key {a5e5e12b-6292-40ad-ad32-328b27d13461} was loaded during application startup. {"EventId":{"Id":65,"Name":"KeyRingWasLoadedOnStartup"},"SourceContext":"Microsoft.AspNetCore.DataProtection.Internal.DataProtectionHostedService"}
+[2025-10-17 04:05:16.632 +03:30 INF] Now listening on: https://localhost:53319 {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-17 04:05:16.644 +03:30 INF] Now listening on: http://localhost:53320 {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-17 04:05:16.665 +03:30 DBG] Loaded hosting startup assembly ATDS.API {"EventId":{"Id":13,"Name":"HostingStartupAssemblyLoaded"},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics"}
+[2025-10-17 04:05:16.674 +03:30 DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery {"EventId":{"Id":13,"Name":"HostingStartupAssemblyLoaded"},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics"}
+[2025-10-17 04:05:16.682 +03:30 DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh {"EventId":{"Id":13,"Name":"HostingStartupAssemblyLoaded"},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics"}
+[2025-10-17 04:05:16.691 +03:30 DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net {"EventId":{"Id":13,"Name":"HostingStartupAssemblyLoaded"},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics"}
+[2025-10-17 04:05:16.775 +03:30 INF] Application started. Press Ctrl+C to shut down. {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-17 04:05:16.783 +03:30 INF] Hosting environment: Development {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-17 04:05:16.808 +03:30 DBG] Connection id "0HNGD2K5KKAE2" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-17 04:05:16.808 +03:30 DBG] Connection id "0HNGD2K5KKAE3" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-17 04:05:16.811 +03:30 DBG] Connection id "0HNGD2K5KKAE2" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.811 +03:30 DBG] Connection id "0HNGD2K5KKAE3" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.808 +03:30 INF] Content root path: C:\Source\ATDS\ATDS\src\ATDS.API {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-17 04:05:16.845 +03:30 DBG] Connection id "0HNGD2K5KKAE2" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.848 +03:30 DBG] Connection id "0HNGD2K5KKAE3" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.854 +03:30 DBG] Hosting started {"EventId":{"Id":2,"Name":"Started"},"SourceContext":"Microsoft.Extensions.Hosting.Internal.Host"}
+[2025-10-17 04:05:16.876 +03:30 DBG] Failed to authenticate HTTPS connection. {"EventId":{"Id":1,"Name":"AuthenticationFailed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware","ConnectionId":"0HNGD2K5KKAE3"}
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+[2025-10-17 04:05:16.876 +03:30 DBG] Failed to authenticate HTTPS connection. {"EventId":{"Id":1,"Name":"AuthenticationFailed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware","ConnectionId":"0HNGD2K5KKAE2"}
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+[2025-10-17 04:05:16.914 +03:30 DBG] Connection id "0HNGD2K5KKAE3" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.914 +03:30 DBG] Connection id "0HNGD2K5KKAE2" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:16.929 +03:30 DBG] Connection id "0HNGD2K5KKAE2" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-17 04:05:16.929 +03:30 DBG] Connection id "0HNGD2K5KKAE3" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-17 04:05:17.025 +03:30 DBG] Connection id "0HNGD2K5KKAE4" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:17.032 +03:30 DBG] Connection id "0HNGD2K5KKAE4" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-17 04:05:17.075 +03:30 DBG] Connection 0HNGD2K5KKAE4 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-17 04:05:17.148 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.374 +03:30 DBG] Wildcard detected, all requests with hosts will be allowed. {"EventId":{"Name":"WildcardDetected"},"SourceContext":"Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.408 +03:30 DBG] 1 candidate(s) found for the request path '/' {"EventId":{"Id":1001,"Name":"CandidatesFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.420 +03:30 DBG] Request matched endpoint 'HTTP: GET /' {"EventId":{"Id":1,"Name":"MatchSuccess"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.436 +03:30 DBG] Static files was skipped as the request already matched an endpoint. {"EventId":{"Id":15,"Name":"EndpointMatched"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.516 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.537 +03:30 INF] Executing endpoint 'HTTP: GET /' {"EventId":{"Name":"ExecutingEndpoint"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointMiddleware","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.557 +03:30 INF] Executing RedirectResult, redirecting to /swagger. {"EventId":{"Id":1,"Name":"RedirectResultExecuting"},"SourceContext":"Microsoft.AspNetCore.Http.Result.RedirectResult","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.566 +03:30 INF] Executed endpoint 'HTTP: GET /' {"EventId":{"Id":1,"Name":"ExecutedEndpoint"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointMiddleware","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.582 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 439.5285ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000001","RequestPath":"/","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.590 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.651 +03:30 DBG] No candidates found for the request path '/swagger/index.html' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.664 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.720 +03:30 DBG] Response markup is scheduled to include Browser Link script injection. {"EventId":{"Id":1,"Name":"SetUpResponseForBrowserLink"},"SourceContext":"Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.734 +03:30 DBG] Response markup is scheduled to include browser refresh script injection. {"EventId":{"Id":1,"Name":"SetUpResponseForBrowserRefresh"},"SourceContext":"Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.762 +03:30 DBG] Response markup was updated to include Browser Link script injection. {"EventId":{"Id":2,"Name":"BrowserConfiguredForBrowserLink"},"SourceContext":"Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.771 +03:30 DBG] Response markup was updated to include browser refresh script injection. {"EventId":{"Id":2,"Name":"BrowserConfiguredForRefreshes"},"SourceContext":"Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.778 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 188.1105ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.781 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/_vs/browserLink - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000007","RequestPath":"/_vs/browserLink","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.781 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/_framework/aspnetcore-browser-refresh.js - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000005","RequestPath":"/_framework/aspnetcore-browser-refresh.js","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.819 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/_framework/aspnetcore-browser-refresh.js - 200 13752 application/javascript; charset=utf-8 38.3335ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000005","RequestPath":"/_framework/aspnetcore-browser-refresh.js","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.863 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.8995ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000007","RequestPath":"/_vs/browserLink","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.928 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.943 +03:30 DBG] No candidates found for the request path '/swagger/v1/swagger.json' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGD2K5KKAE4:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.952 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGD2K5KKAE4:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGD2K5KKAE4"}
+[2025-10-17 04:05:17.992 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 63.6518ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGD2K5KKAE4:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGD2K5KKAE4"}

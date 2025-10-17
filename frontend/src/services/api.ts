@@ -11,7 +11,7 @@ import {
   AttendanceSummaryDto,
   PayrollCycleDto,
   ReportFilterDto
-} from '../types/api';
+} from '../types/api.ts';
 
 class ApiService {
   private api: AxiosInstance;

@@ -1,0 +1,12 @@
+C:\Source\ATDS\ATDS\src\ATDS.Core\bin\Debug\net8.0\ATDS.Core.deps.json
+C:\Source\ATDS\ATDS\src\ATDS.Core\bin\Debug\net8.0\ATDS.Core.dll
+C:\Source\ATDS\ATDS\src\ATDS.Core\bin\Debug\net8.0\ATDS.Core.pdb
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.AssemblyInfoInputs.cache
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.AssemblyInfo.cs
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.csproj.CoreCompileInputs.cache
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.dll
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\refint\ATDS.Core.dll
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.pdb
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ref\ATDS.Core.dll
+C:\Source\ATDS\ATDS\src\ATDS.Core\obj\Debug\net8.0\ATDS.Core.sourcelink.json

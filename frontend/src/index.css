@@ -6,6 +6,7 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   direction: rtl;
+  background-color: #f8f9fa;
 }
 
 code {
@@ -41,126 +42,180 @@ html, body, #root {
 }
 
 /* RTL Support */
-.MuiTypography-root {
+.rtl {
   direction: rtl;
   text-align: right;
 }
 
-.MuiInputBase-root {
-  direction: rtl;
+/* Custom Bootstrap overrides */
+.btn-primary {
+  background-color: #1976d2;
+  border-color: #1976d2;
 }
 
-.MuiFormLabel-root {
-  right: 0;
-  left: auto;
+.btn-primary:hover {
+  background-color: #1565c0;
+  border-color: #1565c0;
 }
 
-.MuiInputLabel-shrink {
-  transform-origin: top right;
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.5rem;
 }
 
-.MuiOutlinedInput-notchedOutline {
-  text-align: right;
+.card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  font-weight: 600;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table th {
+  border-top: none;
+  font-weight: 600;
+  background-color: #f8f9fa;
 }
 
 /* Custom animations */
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .fade-in {
-  animation: fadeIn 0.3s ease-in-out;
+  animation: fadeIn 0.5s ease-in-out;
 }
 
-/* Loading spinner */
-.loading-spinner {
+/* Login page styles */
+.login-container {
+  min-height: 100vh;
   display: flex;
-  justify-content: center;
   align-items: center;
-  height: 100vh;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
 }
 
-/* Custom button styles */
-.gradient-button {
-  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
-  border: none;
+.login-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Dashboard styles */
+.dashboard-card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.stat-card h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.stat-card p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Sidebar styles */
+.sidebar {
+  background: #2c3e50;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.sidebar .nav-link {
+  color: #ecf0f1;
+  padding: 1rem 1.5rem;
+  border-radius: 0;
   transition: all 0.3s ease;
 }
 
-.gradient-button:hover {
-  background: linear-gradient(135deg, #1565c0 0%, #1976d2 100%);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+.sidebar .nav-link:hover {
+  background-color: #34495e;
+  color: #3498db;
 }
 
-/* Card hover effects */
-.hover-card {
-  transition: all 0.3s ease;
+.sidebar .nav-link.active {
+  background-color: #3498db;
+  color: white;
 }
 
-.hover-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    min-height: auto;
+  }
+  
+  .login-card {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
 }
 
-/* Custom focus styles */
-.MuiButton-root:focus {
-  outline: 2px solid #1976d2;
-  outline-offset: 2px;
+/* Persian DatePicker Styles */
+.react-persian-datepicker {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-.MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
-  border-color: #1976d2;
-  border-width: 2px;
+.react-persian-datepicker input {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-/* Table styles */
-.MuiTableContainer-root {
-  border-radius: 12px;
-  overflow: hidden;
+.react-persian-datepicker .calendar {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-.MuiTableHead-root {
-  background-color: rgba(25, 118, 210, 0.05);
+.react-persian-datepicker .calendar-header {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-.MuiTableRow-root:hover {
-  background-color: rgba(25, 118, 210, 0.02);
+.react-persian-datepicker .calendar-body {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-/* Chip styles */
-.MuiChip-root {
-  border-radius: 8px;
-  font-weight: 500;
+.react-persian-datepicker .calendar-day {
+  direction: rtl;
+  text-align: center;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-/* Dialog styles */
-.MuiDialog-paper {
-  border-radius: 16px;
+.react-persian-datepicker .calendar-month {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
 
-/* Paper styles */
-.MuiPaper-root {
-  border-radius: 12px;
-}
-
-/* Custom shadows */
-.custom-shadow-1 {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-.custom-shadow-2 {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
-}
-
-.custom-shadow-3 {
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+.react-persian-datepicker .calendar-year {
+  direction: rtl;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
 }
