@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Vazirmatn', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  direction: rtl;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* RTL Support */
+.MuiTypography-root {
+  direction: rtl;
+  text-align: right;
+}
+
+.MuiInputBase-root {
+  direction: rtl;
+}
+
+.MuiFormLabel-root {
+  right: 0;
+  left: auto;
+}
+
+.MuiInputLabel-shrink {
+  transform-origin: top right;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  text-align: right;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Loading spinner */
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Custom button styles */
+.gradient-button {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  border: none;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.gradient-button:hover {
+  background: linear-gradient(135deg, #1565c0 0%, #1976d2 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.3);
+}
+
+/* Card hover effects */
+.hover-card {
+  transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom focus styles */
+.MuiButton-root:focus {
+  outline: 2px solid #1976d2;
+  outline-offset: 2px;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #1976d2;
+  border-width: 2px;
+}
+
+/* Table styles */
+.MuiTableContainer-root {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.MuiTableHead-root {
+  background-color: rgba(25, 118, 210, 0.05);
+}
+
+.MuiTableRow-root:hover {
+  background-color: rgba(25, 118, 210, 0.02);
+}
+
+/* Chip styles */
+.MuiChip-root {
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Dialog styles */
+.MuiDialog-paper {
+  border-radius: 16px;
+}
+
+/* Paper styles */
+.MuiPaper-root {
+  border-radius: 12px;
+}
+
+/* Custom shadows */
+.custom-shadow-1 {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.custom-shadow-2 {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.custom-shadow-3 {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}

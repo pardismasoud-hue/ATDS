@@ -1,0 +1,616 @@
+2025-10-16 23:24:24.362 +03:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-16 23:24:24.789 +03:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-16 23:24:25.485 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+2025-10-16 23:24:25.502 +03:30 [DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+2025-10-16 23:24:25.515 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:24:25.533 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+[2025-10-16 23:30:48.720 +03:30 DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"] {"EventId":{"Id":12,"Name":"RegisteredModelBinderProviders"},"SourceContext":"Microsoft.AspNetCore.Mvc.ModelBinding.ModelBinderFactory"}
+[2025-10-16 23:30:48.941 +03:30 DBG] An 'IServiceProvider' was created for internal use by Entity Framework. {"EventId":{"Id":10401,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ServiceProviderCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-16 23:30:49.533 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.533 +03:30 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.534 +03:30 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.534 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.534 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.534 +03:30 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.534 +03:30 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId":{"Id":10601,"Name":"Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"},"SourceContext":"Microsoft.EntityFrameworkCore.Model"}
+[2025-10-16 23:30:49.709 +03:30 WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-16 23:30:49.709 +03:30 WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-16 23:30:49.709 +03:30 WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-16 23:30:49.710 +03:30 WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'. {"EventId":{"Id":30000,"Name":"Microsoft.EntityFrameworkCore.Model.Validation.DecimalTypeDefaultWarning"},"SourceContext":"Microsoft.EntityFrameworkCore.Model.Validation"}
+[2025-10-16 23:30:49.857 +03:30 DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None {"EventId":{"Id":10403,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ContextInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-16 23:30:49.868 +03:30 DBG] Creating DbConnection. {"EventId":{"Id":20005,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:49.911 +03:30 DBG] Created DbConnection. (40ms). {"EventId":{"Id":20006,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:49.916 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.647 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.652 +03:30 DBG] Creating DbCommand for 'ExecuteNonQuery'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.659 +03:30 DBG] Created DbCommand for 'ExecuteNonQuery' (4ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.662 +03:30 DBG] Initialized DbCommand for 'ExecuteNonQuery' (10ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.669 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.750 +03:30 INF] Executed DbCommand (79ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.753 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.761 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (5ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.763 +03:30 DBG] Creating DbCommand for 'ExecuteScalar'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.764 +03:30 DBG] Created DbCommand for 'ExecuteScalar' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.764 +03:30 DBG] Initialized DbCommand for 'ExecuteScalar' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:51.764 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.765 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:51.766 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.215 +03:30 INF] Executed DbCommand (449ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.216 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.217 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.235 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.237 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.240 +03:30 DBG] Creating DbCommand for 'ExecuteNonQuery'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.241 +03:30 DBG] Created DbCommand for 'ExecuteNonQuery' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.241 +03:30 DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.241 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.258 +03:30 INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.262 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.263 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.269 +03:30 DBG] Creating DbCommand for 'ExecuteScalar'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.269 +03:30 DBG] Created DbCommand for 'ExecuteScalar' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.269 +03:30 DBG] Initialized DbCommand for 'ExecuteScalar' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.269 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.270 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.270 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.287 +03:30 INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0 {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.288 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.288 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.349 +03:30 DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.529 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Stores AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.570 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.571 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.571 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.571 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.571 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.572 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.644 +03:30 INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.657 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.658 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 12ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.659 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.659 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.660 +03:30 DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.665 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Shifts AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.665 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.666 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.666 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.666 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.666 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.666 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.672 +03:30 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.673 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.673 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.673 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.673 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.674 +03:30 DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.678 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE Not(u.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.678 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.679 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.679 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.679 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.679 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.679 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.687 +03:30 INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.687 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.687 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.687 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.688 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.689 +03:30 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.692 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Employees AS e
+                WHERE Not(e.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.693 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.693 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.693 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.694 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.694 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.694 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.746 +03:30 INF] Executed DbCommand (52ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.746 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.747 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.747 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.747 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.749 +03:30 DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.754 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM PaymentScheduleRules AS p
+                WHERE Not(p.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.754 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.755 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.755 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.755 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.755 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.755 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.760 +03:30 INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.761 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.761 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.761 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.761 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.762 +03:30 DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()' {"EventId":{"Id":10111,"Name":"Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.766 +03:30 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM AttendanceRecords AS a
+                WHERE Not(a.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId":{"Id":10107,"Name":"Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"},"SourceContext":"Microsoft.EntityFrameworkCore.Query"}
+[2025-10-16 23:30:52.766 +03:30 DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20000,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpening"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.767 +03:30 DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20001,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionOpened"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.767 +03:30 DBG] Creating DbCommand for 'ExecuteReader'. {"EventId":{"Id":20103,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreating"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.767 +03:30 DBG] Created DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20104,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandCreated"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.767 +03:30 DBG] Initialized DbCommand for 'ExecuteReader' (0ms). {"EventId":{"Id":20106,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandInitialized"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.767 +03:30 DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20100,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuting"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.772 +03:30 INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END {"EventId":{"Id":20101,"Name":"Microsoft.EntityFrameworkCore.Database.Command.CommandExecuted"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.772 +03:30 DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20301,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.773 +03:30 DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results. {"EventId":{"Id":20300,"Name":"Microsoft.EntityFrameworkCore.Database.Command.DataReaderDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Command"}
+[2025-10-16 23:30:52.773 +03:30 DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20002,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.773 +03:30 DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms). {"EventId":{"Id":20003,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionClosed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.777 +03:30 DBG] 'AtdsDbContext' disposed. {"EventId":{"Id":10407,"Name":"Microsoft.EntityFrameworkCore.Infrastructure.ContextDisposed"},"SourceContext":"Microsoft.EntityFrameworkCore.Infrastructure"}
+[2025-10-16 23:30:52.779 +03:30 DBG] Disposing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'. {"EventId":{"Id":20007,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionDisposing"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.781 +03:30 DBG] Disposed connection to database '' on server '' (1ms). {"EventId":{"Id":20008,"Name":"Microsoft.EntityFrameworkCore.Database.Connection.ConnectionDisposed"},"SourceContext":"Microsoft.EntityFrameworkCore.Database.Connection"}
+[2025-10-16 23:30:52.782 +03:30 INF] Starting ATDS API {}
+[2025-10-16 23:30:52.787 +03:30 DBG] Hosting starting {"EventId":{"Id":1,"Name":"Starting"},"SourceContext":"Microsoft.Extensions.Hosting.Internal.Host"}
+[2025-10-16 23:30:52.797 +03:30 INF] User profile is available. Using 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. {"EventId":{"Id":63,"Name":"UsingProfileAsKeyRepositoryWithDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[2025-10-16 23:30:52.805 +03:30 DBG] Reading data from file 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys\key-a5e5e12b-6292-40ad-ad32-328b27d13461.xml'. {"EventId":{"Id":37,"Name":"ReadingDataFromFile"},"SourceContext":"Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository"}
+[2025-10-16 23:30:52.810 +03:30 DBG] Found key {a5e5e12b-6292-40ad-ad32-328b27d13461}. {"EventId":{"Id":18,"Name":"FoundKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[2025-10-16 23:30:52.818 +03:30 DBG] Considering key {a5e5e12b-6292-40ad-ad32-328b27d13461} with expiration date 2025-12-31 07:43:06Z as default key. {"EventId":{"Id":13,"Name":"ConsideringKeyWithExpirationDateAsDefaultKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+[2025-10-16 23:30:52.821 +03:30 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 {"SourceContext":"Microsoft.AspNetCore.DataProtection.TypeForwardingActivator"}
+[2025-10-16 23:30:52.822 +03:30 DBG] Decrypting secret element using Windows DPAPI. {"EventId":{"Id":51,"Name":"DecryptingSecretElementUsingWindowsDPAPI"},"SourceContext":"Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor"}
+[2025-10-16 23:30:52.824 +03:30 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 {"SourceContext":"Microsoft.AspNetCore.DataProtection.TypeForwardingActivator"}
+[2025-10-16 23:30:52.825 +03:30 DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC. {"EventId":{"Id":4,"Name":"OpeningCNGAlgorithmFromProviderWithChainingModeCBC"},"SourceContext":"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory"}
+[2025-10-16 23:30:52.826 +03:30 DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC. {"EventId":{"Id":3,"Name":"OpeningCNGAlgorithmFromProviderWithHMAC"},"SourceContext":"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory"}
+[2025-10-16 23:30:52.827 +03:30 DBG] Using key {a5e5e12b-6292-40ad-ad32-328b27d13461} as the default key. {"EventId":{"Id":2,"Name":"UsingKeyAsDefaultKey"},"SourceContext":"Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingProvider"}
+[2025-10-16 23:30:52.828 +03:30 DBG] Key ring with default key {a5e5e12b-6292-40ad-ad32-328b27d13461} was loaded during application startup. {"EventId":{"Id":65,"Name":"KeyRingWasLoadedOnStartup"},"SourceContext":"Microsoft.AspNetCore.DataProtection.Internal.DataProtectionHostedService"}
+[2025-10-16 23:30:52.911 +03:30 INF] Now listening on: https://localhost:53319 {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-16 23:30:52.912 +03:30 INF] Now listening on: http://localhost:53320 {"EventId":{"Id":14,"Name":"ListeningOnAddress"},"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-16 23:30:52.912 +03:30 DBG] Loaded hosting startup assembly ATDS.API {"EventId":{"Id":13,"Name":"HostingStartupAssemblyLoaded"},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics"}
+[2025-10-16 23:30:52.912 +03:30 INF] Application started. Press Ctrl+C to shut down. {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-16 23:30:52.912 +03:30 INF] Hosting environment: Development {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-16 23:30:52.912 +03:30 INF] Content root path: C:\Source\ATDS\ATDS\src\ATDS.API {"SourceContext":"Microsoft.Hosting.Lifetime"}
+[2025-10-16 23:30:52.913 +03:30 DBG] Hosting started {"EventId":{"Id":2,"Name":"Started"},"SourceContext":"Microsoft.Extensions.Hosting.Internal.Host"}
+[2025-10-16 23:31:01.248 +03:30 DBG] Connection id "0HNGCTQTG6003" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:31:01.249 +03:30 DBG] Connection id "0HNGCTQTG6003" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:31:01.300 +03:30 DBG] Connection 0HNGCTQTG6003 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:31:01.340 +03:30 INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.342 +03:30 DBG] Wildcard detected, all requests with hosts will be allowed. {"EventId":{"Name":"WildcardDetected"},"SourceContext":"Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.363 +03:30 DBG] No candidates found for the request path '/swagger' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.364 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.383 +03:30 DBG] Connection id "0HNGCTQTG6003" completed keep alive response. {"EventId":{"Id":9,"Name":"ConnectionKeepAlive"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger"}
+[2025-10-16 23:31:01.385 +03:30 INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 46.5119ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6003:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.388 +03:30 INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6003:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.388 +03:30 DBG] No candidates found for the request path '/swagger/index.html' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6003:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.388 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6003:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.465 +03:30 DBG] Connection id "0HNGCTQTG6003" completed keep alive response. {"EventId":{"Id":9,"Name":"ConnectionKeepAlive"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections","RequestId":"0HNGCTQTG6003:00000002","RequestPath":"/swagger/index.html"}
+[2025-10-16 23:31:01.466 +03:30 INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 77.9293ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6003:00000002","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6003"}
+[2025-10-16 23:31:01.851 +03:30 DBG] Connection id "0HNGCTQTG6003" reset. {"EventId":{"Id":19,"Name":"ConnectionReset"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:31:01.852 +03:30 DBG] Connection id "0HNGCTQTG6003" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:31:01.853 +03:30 DBG] Connection id "0HNGCTQTG6003" disconnecting. {"EventId":{"Id":10,"Name":"ConnectionDisconnect"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:31:01.860 +03:30 DBG] Connection id "0HNGCTQTG6003" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:07.985 +03:30 DBG] Connection id "0HNGCTQTG6004" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:07.986 +03:30 DBG] Connection id "0HNGCTQTG6004" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:07.988 +03:30 DBG] Connection id "0HNGCTQTG6005" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:07.988 +03:30 DBG] Connection id "0HNGCTQTG6005" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:08.017 +03:30 DBG] Connection 0HNGCTQTG6005 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:08.017 +03:30 DBG] Connection 0HNGCTQTG6004 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:08.086 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.087 +03:30 DBG] No candidates found for the request path '/swagger' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.088 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.094 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger - 301 0 null 7.5217ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000001","RequestPath":"/swagger","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.114 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.114 +03:30 DBG] No candidates found for the request path '/swagger/index.html' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.114 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.127 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 13.0896ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000003","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.291 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000005","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.292 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui.css' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:00000005","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.292 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:00000005","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.293 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000007","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.294 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000009","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.294 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:00000007","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.294 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:00000009","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.294 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:00000007","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.294 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:00000009","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.321 +03:30 INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6004:00000005","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.322 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - 200 144929 text/css 30.4758ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000005","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.323 +03:30 INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6004:00000009","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.323 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 29.5156ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000009","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.352 +03:30 INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6004:00000007","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.353 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 59.6612ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:00000007","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.528 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.529 +03:30 DBG] No candidates found for the request path '/swagger/favicon-32x32.png' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6004:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.529 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6004:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.530 +03:30 INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6004:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:08.530 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - 200 628 image/png 1.8075ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6004:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6004"}
+[2025-10-16 23:36:19.021 +03:30 DBG] Connection id "0HNGCTQTG6006" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:19.021 +03:30 DBG] Connection id "0HNGCTQTG6006" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:19.021 +03:30 DBG] Connection id "0HNGCTQTG6007" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:19.021 +03:30 DBG] Connection id "0HNGCTQTG6007" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:19.044 +03:30 DBG] Connection 0HNGCTQTG6006 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:19.044 +03:30 DBG] Connection 0HNGCTQTG6007 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:19.052 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.052 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.052 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.052 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.137 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.173 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 121.2037ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:19.174 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:34.393 +03:30 DBG] Connection id "0HNGCTQTG6008" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:34.393 +03:30 DBG] Connection id "0HNGCTQTG6008" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:34.401 +03:30 DBG] Connection 0HNGCTQTG6008 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:34.405 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000001","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.406 +03:30 DBG] No candidates found for the request path '/swagger/index.html' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:00000001","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.406 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:00000001","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.407 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.5185ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000001","RequestPath":"/swagger/index.html","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.448 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui.css' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000007","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000005","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:00000007","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:00000005","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.449 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:00000007","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.450 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:00000005","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.455 +03:30 INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6008:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.455 +03:30 INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6008:00000007","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.455 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 5.6345ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000007","RequestPath":"/swagger/swagger-ui-standalone-preset.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.455 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - 200 144929 text/css 6.5243ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000003","RequestPath":"/swagger/swagger-ui.css","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.459 +03:30 INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6008:00000005","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.459 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 9.6019ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000005","RequestPath":"/swagger/swagger-ui-bundle.js","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.742 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.742 +03:30 DBG] No candidates found for the request path '/swagger/v1/swagger.json' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.742 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.761 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.762 +03:30 DBG] No candidates found for the request path '/swagger/favicon-32x32.png' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6008:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.762 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6008:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.762 +03:30 INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' {"EventId":{"Id":2,"Name":"FileServed"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6008:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.762 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - 200 628 image/png 0.9035ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:0000000B","RequestPath":"/swagger/favicon-32x32.png","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:34.879 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 137.4718ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6008:00000009","RequestPath":"/swagger/v1/swagger.json","ConnectionId":"0HNGCTQTG6008"}
+[2025-10-16 23:36:37.406 +03:30 DBG] Connection id "0HNGCTQTG6008" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:36:37.408 +03:30 DBG] Connection id "0HNGCTQTG6008" is closed. The last processed stream ID was 11. {"EventId":{"Id":48,"Name":"Http2ConnectionClosed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:36:37.409 +03:30 DBG] Connection id "0HNGCTQTG6008" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:36:37.409 +03:30 DBG] The connection queue processing loop for 0HNGCTQTG6008 completed. {"EventId":{"Id":62,"Name":"Http2ConnectionQueueProcessingCompleted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:36:37.411 +03:30 DBG] Connection id "0HNGCTQTG6008" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:49.817 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.817 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.817 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.818 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.820 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.825 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 7.7719ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:49.825 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6007:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6007"}
+[2025-10-16 23:36:54.427 +03:30 DBG] Connection id "0HNGCTQTG6009" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:54.428 +03:30 DBG] Connection id "0HNGCTQTG6009" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:36:54.437 +03:30 DBG] Connection 0HNGCTQTG6009 established using the following protocol: "Tls13" {"EventId":{"Id":3,"Name":"HttpsConnectionEstablished"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware"}
+[2025-10-16 23:36:54.438 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.438 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.438 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.438 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.442 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.443 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 5.2869ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:36:54.443 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000001","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:03.231 +03:30 DBG] Connection id "0HNGCTQTG6007" reset. {"EventId":{"Id":19,"Name":"ConnectionReset"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.231 +03:30 DBG] Connection id "0HNGCTQTG6006" reset. {"EventId":{"Id":19,"Name":"ConnectionReset"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.231 +03:30 DBG] Connection id "0HNGCTQTG6006" is closed. The last processed stream ID was 0. {"EventId":{"Id":48,"Name":"Http2ConnectionClosed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.231 +03:30 DBG] Connection id "0HNGCTQTG6007" is closed. The last processed stream ID was 3. {"EventId":{"Id":48,"Name":"Http2ConnectionClosed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.232 +03:30 DBG] Connection id "0HNGCTQTG6006" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.232 +03:30 DBG] Connection id "0HNGCTQTG6007" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.232 +03:30 DBG] The connection queue processing loop for 0HNGCTQTG6007 completed. {"EventId":{"Id":62,"Name":"Http2ConnectionQueueProcessingCompleted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.233 +03:30 DBG] Connection id "0HNGCTQTG6007" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:03.234 +03:30 DBG] The connection queue processing loop for 0HNGCTQTG6006 completed. {"EventId":{"Id":62,"Name":"Http2ConnectionQueueProcessingCompleted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.234 +03:30 DBG] Connection id "0HNGCTQTG6006" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:03.338 +03:30 DBG] Connection id "0HNGCTQTG6004" reset. {"EventId":{"Id":19,"Name":"ConnectionReset"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.338 +03:30 DBG] Connection id "0HNGCTQTG6004" is closed. The last processed stream ID was 11. {"EventId":{"Id":48,"Name":"Http2ConnectionClosed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.338 +03:30 DBG] Connection id "0HNGCTQTG6005" reset. {"EventId":{"Id":19,"Name":"ConnectionReset"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.338 +03:30 DBG] Connection id "0HNGCTQTG6004" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.338 +03:30 DBG] Connection id "0HNGCTQTG6005" is closed. The last processed stream ID was 0. {"EventId":{"Id":48,"Name":"Http2ConnectionClosed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.339 +03:30 DBG] Connection id "0HNGCTQTG6005" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:03.339 +03:30 DBG] The connection queue processing loop for 0HNGCTQTG6004 completed. {"EventId":{"Id":62,"Name":"Http2ConnectionQueueProcessingCompleted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.339 +03:30 DBG] Connection id "0HNGCTQTG6004" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:03.339 +03:30 DBG] The connection queue processing loop for 0HNGCTQTG6005 completed. {"EventId":{"Id":62,"Name":"Http2ConnectionQueueProcessingCompleted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Http2"}
+[2025-10-16 23:37:03.340 +03:30 DBG] Connection id "0HNGCTQTG6005" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:51.131 +03:30 DBG] Connection id "0HNGCTQTG600A" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:51.131 +03:30 DBG] Connection id "0HNGCTQTG600A" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:51.131 +03:30 DBG] Connection id "0HNGCTQTG600A" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:51.133 +03:30 DBG] Failed to authenticate HTTPS connection. {"EventId":{"Id":1,"Name":"AuthenticationFailed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware","ConnectionId":"0HNGCTQTG600A"}
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+[2025-10-16 23:37:51.154 +03:30 DBG] Connection id "0HNGCTQTG600A" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:37:51.154 +03:30 DBG] Connection id "0HNGCTQTG600A" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:37:52.842 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.843 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.843 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.843 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.844 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.846 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 4.2246ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:37:52.846 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000003","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:15.380 +03:30 DBG] Connection id "0HNGCTQTG600B" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:38:15.380 +03:30 DBG] Connection id "0HNGCTQTG600B" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:15.380 +03:30 DBG] Connection id "0HNGCTQTG600B" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:15.381 +03:30 DBG] Failed to authenticate HTTPS connection. {"EventId":{"Id":1,"Name":"AuthenticationFailed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware","ConnectionId":"0HNGCTQTG600B"}
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+[2025-10-16 23:38:15.382 +03:30 DBG] Connection id "0HNGCTQTG600B" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:15.382 +03:30 DBG] Connection id "0HNGCTQTG600B" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:38:16.306 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.307 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.307 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.308 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.308 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.309 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 3.2532ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:16.309 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000005","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.014 +03:30 DBG] Connection id "0HNGCTQTG600C" received FIN. {"EventId":{"Id":6,"Name":"ConnectionReadFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:38:28.014 +03:30 DBG] Connection id "0HNGCTQTG600C" accepted. {"EventId":{"Id":39,"Name":"ConnectionAccepted"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:28.014 +03:30 DBG] Connection id "0HNGCTQTG600C" started. {"EventId":{"Id":1,"Name":"ConnectionStart"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:28.016 +03:30 DBG] Failed to authenticate HTTPS connection. {"EventId":{"Id":1,"Name":"AuthenticationFailed"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware","ConnectionId":"0HNGCTQTG600C"}
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+[2025-10-16 23:38:28.018 +03:30 DBG] Connection id "0HNGCTQTG600C" stopped. {"EventId":{"Id":2,"Name":"ConnectionStop"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[2025-10-16 23:38:28.018 +03:30 DBG] Connection id "0HNGCTQTG600C" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId":{"Id":7,"Name":"ConnectionWriteFin"},"SourceContext":"Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[2025-10-16 23:38:28.188 +03:30 INF] Request starting HTTP/2 GET https://localhost:53319/ - null null {"EventId":{"Id":1},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.188 +03:30 DBG] No candidates found for the request path '/' {"EventId":{"Id":1000,"Name":"CandidatesNotFound"},"SourceContext":"Microsoft.AspNetCore.Routing.Matching.DfaMatcher","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.188 +03:30 DBG] Request did not match any endpoints {"EventId":{"Id":2,"Name":"MatchFailure"},"SourceContext":"Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.189 +03:30 DBG] The request path  does not match the path filter {"EventId":{"Id":3,"Name":"PathMismatch"},"SourceContext":"Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.189 +03:30 DBG] AuthenticationScheme: Bearer was not authenticated. {"EventId":{"Id":9,"Name":"AuthenticationSchemeNotAuthenticated"},"SourceContext":"Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.190 +03:30 INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 1.6951ms {"EventId":{"Id":2},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}
+[2025-10-16 23:38:28.190 +03:30 INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404 {"EventId":{"Id":16},"SourceContext":"Microsoft.AspNetCore.Hosting.Diagnostics","RequestId":"0HNGCTQTG6009:00000007","RequestPath":"/","ConnectionId":"0HNGCTQTG6009"}

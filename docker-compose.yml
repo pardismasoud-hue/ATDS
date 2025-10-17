@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  atds-api:
+    build:
+      context: .
+      dockerfile: src/ATDS.API/Dockerfile
+    ports:
+      - "7001:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=atds-db;Database=ATDS;User Id=sa;Password=YourStrong@Passw0rd;TrustServerCertificate=true
+    depends_on:
+      - atds-db
+    networks:
+      - atds-network
+
+  atds-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Passw0rd
+    ports:
+      - "1433:1433"
+    volumes:
+      - atds-db-data:/var/opt/mssql
+    networks:
+      - atds-network
+
+  atds-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    depends_on:
+      - atds-api
+    networks:
+      - atds-network
+
+volumes:
+  atds-db-data:
+
+networks:
+  atds-network:
+    driver: bridge

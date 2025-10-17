@@ -1,0 +1,116 @@
+2025-10-16 23:47:03.607 +03:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-16 23:47:04.074 +03:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-16 23:47:04.851 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+2025-10-16 23:47:04.865 +03:30 [DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+2025-10-16 23:47:04.879 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:47:04.897 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+2025-10-16 23:47:04.909 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+2025-10-16 23:47:04.925 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+2025-10-16 23:47:04.939 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:47:05.202 +03:30 [WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:47:05.215 +03:30 [WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:47:05.227 +03:30 [WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:47:05.241 +03:30 [WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:47:05.448 +03:30 [DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None
+2025-10-16 23:47:05.521 +03:30 [DBG] Creating DbConnection.
+2025-10-16 23:47:05.597 +03:30 [DBG] Created DbConnection. (76ms).
+2025-10-16 23:47:05.616 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:07.229 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:07.248 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:47:07.271 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (19ms).
+2025-10-16 23:47:07.286 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (39ms).
+2025-10-16 23:47:07.305 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:47:07.429 +03:30 [INF] Executed DbCommand (118ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:47:07.459 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:07.488 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (23ms).
+2025-10-16 23:47:07.505 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:47:07.518 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (13ms).
+2025-10-16 23:47:07.529 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (24ms).
+2025-10-16 23:47:07.544 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:07.564 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:07.581 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:47:08.500 +03:30 [INF] Executed DbCommand (919ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:47:08.516 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.532 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (15ms).
+2025-10-16 23:47:08.593 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.628 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.649 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:47:08.665 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (16ms).
+2025-10-16 23:47:08.681 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (31ms).
+2025-10-16 23:47:08.695 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:47:08.736 +03:30 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:47:08.756 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.768 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (11ms).
+2025-10-16 23:47:08.784 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:47:08.796 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (11ms).
+2025-10-16 23:47:08.807 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (22ms).
+2025-10-16 23:47:08.821 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.830 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.847 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:47:08.911 +03:30 [INF] Executed DbCommand (64ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:47:08.932 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:47:08.947 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (14ms).

@@ -1,0 +1,708 @@
+2025-10-16 23:40:51.003 +03:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-16 23:40:51.229 +03:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-16 23:40:51.802 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+2025-10-16 23:40:51.803 +03:30 [DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+2025-10-16 23:40:51.803 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:40:51.803 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+2025-10-16 23:40:51.803 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+2025-10-16 23:40:51.804 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+2025-10-16 23:40:51.804 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:40:51.991 +03:30 [WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:40:51.992 +03:30 [WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:40:51.992 +03:30 [WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:40:51.992 +03:30 [WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:40:52.152 +03:30 [DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None
+2025-10-16 23:40:52.165 +03:30 [DBG] Creating DbConnection.
+2025-10-16 23:40:52.209 +03:30 [DBG] Created DbConnection. (43ms).
+2025-10-16 23:40:52.212 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.551 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.556 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:40:52.562 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2025-10-16 23:40:52.564 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (9ms).
+2025-10-16 23:40:52.570 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:40:52.603 +03:30 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:40:52.606 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.616 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (6ms).
+2025-10-16 23:40:52.619 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:40:52.619 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:40:52.619 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:40:52.619 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.620 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.621 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:40:52.672 +03:30 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:40:52.673 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.674 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:52.689 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.691 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.694 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:40:52.695 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-16 23:40:52.695 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-16 23:40:52.695 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:40:52.712 +03:30 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:40:52.716 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.717 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:52.723 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:40:52.723 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:40:52.723 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:40:52.723 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.723 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.724 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:40:52.741 +03:30 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:40:52.741 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:52.741 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:52.795 +03:30 [DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()'
+2025-10-16 23:40:52.975 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Stores AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.024 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.024 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.024 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.024 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.024 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.025 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.035 +03:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.048 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.049 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 12ms reading results.
+2025-10-16 23:40:53.050 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.050 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.051 +03:30 [DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()'
+2025-10-16 23:40:53.054 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Shifts AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.055 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.055 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.056 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.056 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.056 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.056 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.060 +03:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.061 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.061 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:40:53.061 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.061 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.062 +03:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()'
+2025-10-16 23:40:53.065 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE Not(u.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.066 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.066 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.066 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.067 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.067 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.067 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.071 +03:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.071 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.071 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:40:53.071 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.071 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.072 +03:30 [DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()'
+2025-10-16 23:40:53.075 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Employees AS e
+                WHERE Not(e.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.075 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.075 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.076 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.076 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.076 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.076 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.081 +03:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.081 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.081 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:40:53.082 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.082 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.083 +03:30 [DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()'
+2025-10-16 23:40:53.088 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM PaymentScheduleRules AS p
+                WHERE Not(p.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.089 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.089 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.089 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.089 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.089 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.089 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.094 +03:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.095 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.095 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:40:53.095 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.096 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.097 +03:30 [DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()'
+2025-10-16 23:40:53.101 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM AttendanceRecords AS a
+                WHERE Not(a.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:40:53.102 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.102 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.102 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:40:53.103 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.103 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:40:53.103 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.107 +03:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:40:53.108 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.108 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:40:53.108 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.108 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:40:53.110 +03:30 [DBG] 'AtdsDbContext' disposed.
+2025-10-16 23:40:53.112 +03:30 [DBG] Disposing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:40:53.113 +03:30 [DBG] Disposed connection to database '' on server '' (1ms).
+2025-10-16 23:40:53.114 +03:30 [INF] Starting ATDS API
+2025-10-16 23:40:53.119 +03:30 [DBG] Hosting starting
+2025-10-16 23:40:53.129 +03:30 [INF] User profile is available. Using 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-16 23:40:53.136 +03:30 [DBG] Reading data from file 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys\key-a5e5e12b-6292-40ad-ad32-328b27d13461.xml'.
+2025-10-16 23:40:53.142 +03:30 [DBG] Found key {a5e5e12b-6292-40ad-ad32-328b27d13461}.
+2025-10-16 23:40:53.150 +03:30 [DBG] Considering key {a5e5e12b-6292-40ad-ad32-328b27d13461} with expiration date 2025-12-31 07:43:06Z as default key.
+2025-10-16 23:40:53.152 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-16 23:40:53.153 +03:30 [DBG] Decrypting secret element using Windows DPAPI.
+2025-10-16 23:40:53.154 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-16 23:40:53.155 +03:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2025-10-16 23:40:53.156 +03:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2025-10-16 23:40:53.158 +03:30 [DBG] Using key {a5e5e12b-6292-40ad-ad32-328b27d13461} as the default key.
+2025-10-16 23:40:53.158 +03:30 [DBG] Key ring with default key {a5e5e12b-6292-40ad-ad32-328b27d13461} was loaded during application startup.
+2025-10-16 23:40:53.256 +03:30 [INF] Now listening on: https://localhost:53319
+2025-10-16 23:40:53.256 +03:30 [INF] Now listening on: http://localhost:53320
+2025-10-16 23:40:53.256 +03:30 [DBG] Loaded hosting startup assembly ATDS.API
+2025-10-16 23:40:53.256 +03:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-16 23:40:53.256 +03:30 [INF] Hosting environment: Development
+2025-10-16 23:40:53.257 +03:30 [INF] Content root path: C:\Source\ATDS\ATDS\src\ATDS.API
+2025-10-16 23:40:53.257 +03:30 [DBG] Hosting started
+2025-10-16 23:40:53.462 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" accepted.
+2025-10-16 23:40:53.464 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" started.
+2025-10-16 23:40:53.529 +03:30 [DBG] Connection 0HNGCU0DVVDL7 established using the following protocol: "Tls13"
+2025-10-16 23:40:53.563 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/ - null null
+2025-10-16 23:40:53.565 +03:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-10-16 23:40:53.593 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:40:53.594 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:40:53.615 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:40:53.655 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:40:53.668 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:40:53.671 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:40:53.671 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:40:53.676 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" completed keep alive response.
+2025-10-16 23:40:53.678 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/ - 302 0 null 116.9856ms
+2025-10-16 23:40:53.681 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null
+2025-10-16 23:40:53.682 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:40:53.682 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:40:53.684 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" completed keep alive response.
+2025-10-16 23:40:53.685 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 3.7619ms
+2025-10-16 23:40:53.685 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:40:53.686 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:40:53.686 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:40:53.755 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" completed keep alive response.
+2025-10-16 23:40:53.756 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 70.4347ms
+2025-10-16 23:40:54.110 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" reset.
+2025-10-16 23:40:54.111 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:40:54.112 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" disconnecting.
+2025-10-16 23:40:54.119 +03:30 [DBG] Connection id "0HNGCU0DVVDL7" stopped.
+2025-10-16 23:40:57.896 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" accepted.
+2025-10-16 23:40:57.897 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" started.
+2025-10-16 23:40:57.925 +03:30 [DBG] Connection 0HNGCU0DVVDL8 established using the following protocol: "Tls13"
+2025-10-16 23:40:57.926 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null
+2025-10-16 23:40:57.927 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:40:57.927 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:40:57.927 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" completed keep alive response.
+2025-10-16 23:40:57.928 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 1.3337ms
+2025-10-16 23:40:57.929 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:40:57.929 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:40:57.929 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:40:57.931 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" completed keep alive response.
+2025-10-16 23:40:57.931 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.8433ms
+2025-10-16 23:40:58.273 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" reset.
+2025-10-16 23:40:58.274 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:40:58.274 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" disconnecting.
+2025-10-16 23:40:58.276 +03:30 [DBG] Connection id "0HNGCU0DVVDL8" stopped.
+2025-10-16 23:44:29.022 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" accepted.
+2025-10-16 23:44:29.022 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" started.
+2025-10-16 23:44:29.040 +03:30 [DBG] Connection 0HNGCU0DVVDL9 established using the following protocol: "Tls13"
+2025-10-16 23:44:29.042 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/ - null null
+2025-10-16 23:44:29.042 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:44:29.043 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:44:29.044 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:44:29.047 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:44:29.051 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:44:29.051 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:44:29.052 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:44:29.052 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" completed keep alive response.
+2025-10-16 23:44:29.052 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/ - 302 0 null 10.2713ms
+2025-10-16 23:44:29.054 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null
+2025-10-16 23:44:29.054 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:44:29.054 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:29.055 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" completed keep alive response.
+2025-10-16 23:44:29.055 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 1.1984ms
+2025-10-16 23:44:29.055 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:44:29.056 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:44:29.056 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:29.057 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" completed keep alive response.
+2025-10-16 23:44:29.057 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.762ms
+2025-10-16 23:44:29.405 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" reset.
+2025-10-16 23:44:29.406 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:44:29.407 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" disconnecting.
+2025-10-16 23:44:29.408 +03:30 [DBG] Connection id "0HNGCU0DVVDL9" stopped.
+2025-10-16 23:44:43.487 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" accepted.
+2025-10-16 23:44:43.487 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" started.
+2025-10-16 23:44:43.487 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" accepted.
+2025-10-16 23:44:43.487 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" started.
+2025-10-16 23:44:43.505 +03:30 [DBG] Connection 0HNGCU0DVVDLB established using the following protocol: "Tls13"
+2025-10-16 23:44:43.506 +03:30 [DBG] Connection 0HNGCU0DVVDLA established using the following protocol: "Tls13"
+2025-10-16 23:44:43.551 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:44:43.551 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:44:43.552 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:44:43.552 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:44:43.555 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:44:43.555 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:44:43.556 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:44:43.556 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:44:43.556 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 5.2393ms
+2025-10-16 23:44:43.566 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger - null null
+2025-10-16 23:44:43.566 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:44:43.566 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.567 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger - 301 0 null 0.6781ms
+2025-10-16 23:44:43.570 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:44:43.570 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:44:43.571 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.578 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 7.6348ms
+2025-10-16 23:44:43.743 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - null null
+2025-10-16 23:44:43.743 +03:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2025-10-16 23:44:43.743 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.745 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - null null
+2025-10-16 23:44:43.746 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - null null
+2025-10-16 23:44:43.746 +03:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2025-10-16 23:44:43.746 +03:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2025-10-16 23:44:43.746 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.746 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.764 +03:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-10-16 23:44:43.764 +03:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-10-16 23:44:43.765 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-standalone-preset.js - 200 312163 text/javascript 18.9356ms
+2025-10-16 23:44:43.765 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui.css - 200 144929 text/css 21.7925ms
+2025-10-16 23:44:43.769 +03:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-10-16 23:44:43.769 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/swagger-ui-bundle.js - 200 1061536 text/javascript 24.7002ms
+2025-10-16 23:44:43.953 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - null null
+2025-10-16 23:44:43.954 +03:30 [DBG] No candidates found for the request path '/swagger/favicon-32x32.png'
+2025-10-16 23:44:43.954 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:43.955 +03:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-10-16 23:44:43.956 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/favicon-32x32.png - 200 628 image/png 2.3366ms
+2025-10-16 23:44:59.141 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" accepted.
+2025-10-16 23:44:59.141 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" started.
+2025-10-16 23:44:59.142 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" accepted.
+2025-10-16 23:44:59.142 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" started.
+2025-10-16 23:44:59.163 +03:30 [DBG] Connection 0HNGCU0DVVDLC established using the following protocol: "Tls13"
+2025-10-16 23:44:59.167 +03:30 [DBG] Connection 0HNGCU0DVVDLD established using the following protocol: "Tls13"
+2025-10-16 23:44:59.176 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:44:59.177 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:44:59.177 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:44:59.177 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:44:59.177 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:44:59.178 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:44:59.178 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:44:59.178 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:44:59.178 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 1.8595ms
+2025-10-16 23:44:59.197 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:44:59.197 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:44:59.197 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:44:59.198 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.4029ms
+2025-10-16 23:45:09.660 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" accepted.
+2025-10-16 23:45:09.660 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" started.
+2025-10-16 23:45:09.670 +03:30 [DBG] Connection 0HNGCU0DVVDLE established using the following protocol: "Tls13"
+2025-10-16 23:45:09.685 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:45:09.686 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:45:09.686 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:09.687 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.3215ms
+2025-10-16 23:45:09.994 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null
+2025-10-16 23:45:09.995 +03:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-16 23:45:09.995 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:10.141 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 146.4556ms
+2025-10-16 23:45:12.739 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:45:12.739 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:45:12.739 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:45:12.740 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:45:12.740 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:45:12.741 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:45:12.741 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:45:12.742 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:45:12.742 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 3.1549ms
+2025-10-16 23:45:12.746 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger - null null
+2025-10-16 23:45:12.746 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:45:12.746 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:12.746 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger - 301 0 null 0.7056ms
+2025-10-16 23:45:12.750 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:45:12.750 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:45:12.750 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:12.751 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 0.96ms
+2025-10-16 23:45:12.998 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null
+2025-10-16 23:45:12.998 +03:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-16 23:45:12.999 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:13.022 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 23.5128ms
+2025-10-16 23:45:16.335 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:45:16.336 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:45:16.336 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:45:16.336 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:45:16.337 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:45:16.338 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:45:16.338 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:45:16.338 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:45:16.338 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 2.934ms
+2025-10-16 23:45:16.348 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:45:16.349 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:45:16.349 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:16.350 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.7003ms
+2025-10-16 23:45:16.433 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null
+2025-10-16 23:45:16.433 +03:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-16 23:45:16.433 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:16.449 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.31ms
+2025-10-16 23:45:26.729 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:45:26.729 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:45:26.730 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:45:26.730 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:45:26.730 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:45:26.731 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:45:26.731 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:45:26.731 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:45:26.731 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 1.7571ms
+2025-10-16 23:45:26.734 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:45:26.734 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:45:26.734 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:26.735 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.183ms
+2025-10-16 23:45:49.882 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" accepted.
+2025-10-16 23:45:49.883 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" started.
+2025-10-16 23:45:49.904 +03:30 [DBG] Connection 0HNGCU0DVVDLF established using the following protocol: "Tls13"
+2025-10-16 23:45:49.912 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:45:49.912 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:45:49.912 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:45:49.912 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:45:49.913 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:45:49.913 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:45:49.914 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:45:49.914 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:45:49.914 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 1.7892ms
+2025-10-16 23:45:49.931 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:45:49.932 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:45:49.932 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:45:49.933 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.4323ms
+2025-10-16 23:46:33.435 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" received FIN.
+2025-10-16 23:46:33.435 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" received FIN.
+2025-10-16 23:46:33.439 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLB completed.
+2025-10-16 23:46:33.439 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" is closed. The last processed stream ID was 0.
+2025-10-16 23:46:33.439 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" is closed. The last processed stream ID was 13.
+2025-10-16 23:46:33.439 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:46:33.439 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:46:33.441 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLA completed.
+2025-10-16 23:46:33.441 +03:30 [DBG] Connection id "0HNGCU0DVVDLB" stopped.
+2025-10-16 23:46:33.441 +03:30 [DBG] Connection id "0HNGCU0DVVDLA" stopped.
+2025-10-16 23:46:49.094 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" received FIN.
+2025-10-16 23:46:49.094 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" received FIN.
+2025-10-16 23:46:49.094 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" is closed. The last processed stream ID was 0.
+2025-10-16 23:46:49.094 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" is closed. The last processed stream ID was 7.
+2025-10-16 23:46:49.094 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLC completed.
+2025-10-16 23:46:49.094 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:46:49.095 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:46:49.096 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLD completed.
+2025-10-16 23:46:49.097 +03:30 [DBG] Connection id "0HNGCU0DVVDLC" stopped.
+2025-10-16 23:46:49.097 +03:30 [DBG] Connection id "0HNGCU0DVVDLD" stopped.
+2025-10-16 23:47:00.920 +03:30 [DBG] Connection id "0HNGCU0DVVDLG" received FIN.
+2025-10-16 23:47:00.920 +03:30 [DBG] Connection id "0HNGCU0DVVDLG" accepted.
+2025-10-16 23:47:00.921 +03:30 [DBG] Connection id "0HNGCU0DVVDLG" started.
+2025-10-16 23:47:00.923 +03:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-16 23:47:00.943 +03:30 [DBG] Connection id "0HNGCU0DVVDLG" stopped.
+2025-10-16 23:47:00.944 +03:30 [DBG] Connection id "0HNGCU0DVVDLG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:47:02.777 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:47:02.778 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:47:02.778 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:47:02.778 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:47:02.778 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:47:02.778 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:47:02.779 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:47:02.779 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:47:02.779 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 1.9478ms
+2025-10-16 23:47:02.787 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:47:02.787 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:47:02.787 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:47:02.788 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.4484ms
+2025-10-16 23:47:03.059 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null
+2025-10-16 23:47:03.060 +03:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-16 23:47:03.060 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:47:03.073 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.5714ms
+2025-10-16 23:47:06.176 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:47:06.176 +03:30 [DBG] 1 candidate(s) found for the request path '/'
+2025-10-16 23:47:06.176 +03:30 [DBG] Request matched endpoint 'HTTP: GET /'
+2025-10-16 23:47:06.177 +03:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2025-10-16 23:47:06.177 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:47:06.178 +03:30 [INF] Executing endpoint 'HTTP: GET /'
+2025-10-16 23:47:06.178 +03:30 [INF] Executing RedirectResult, redirecting to /swagger.
+2025-10-16 23:47:06.178 +03:30 [INF] Executed endpoint 'HTTP: GET /'
+2025-10-16 23:47:06.179 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 302 0 null 2.6416ms
+2025-10-16 23:47:06.186 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:47:06.187 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:47:06.187 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:47:06.188 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 1.9274ms
+2025-10-16 23:47:06.252 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - null null
+2025-10-16 23:47:06.252 +03:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2025-10-16 23:47:06.252 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:47:06.263 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.7076ms
+2025-10-16 23:47:39.841 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" received FIN.
+2025-10-16 23:47:39.842 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" is closed. The last processed stream ID was 3.
+2025-10-16 23:47:39.842 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:47:39.844 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLF completed.
+2025-10-16 23:47:39.846 +03:30 [DBG] Connection id "0HNGCU0DVVDLF" stopped.
+2025-10-16 23:49:17.525 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" is closing.
+2025-10-16 23:49:17.525 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" is closed. The last processed stream ID was 29.
+2025-10-16 23:49:17.529 +03:30 [DBG] The connection queue processing loop for 0HNGCU0DVVDLE completed.
+2025-10-16 23:49:17.529 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" received FIN.
+2025-10-16 23:49:17.531 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" stopped.
+2025-10-16 23:49:17.531 +03:30 [DBG] Connection id "0HNGCU0DVVDLE" sending FIN because: "The Socket transport's send loop completed gracefully."

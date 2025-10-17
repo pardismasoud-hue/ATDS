@@ -1,0 +1,464 @@
+2025-10-16 23:21:46.137 +03:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-16 23:21:46.362 +03:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-16 23:21:46.935 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+2025-10-16 23:21:46.936 +03:30 [DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+2025-10-16 23:21:46.936 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:21:46.936 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+2025-10-16 23:21:46.936 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+2025-10-16 23:21:46.936 +03:30 [DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+2025-10-16 23:21:46.937 +03:30 [DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+2025-10-16 23:21:47.126 +03:30 [WRN] No store type was specified for the decimal property 'LeaveThresholdHours' on entity type 'PaymentScheduleRule'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:21:47.126 +03:30 [WRN] No store type was specified for the decimal property 'LeaveHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:21:47.126 +03:30 [WRN] No store type was specified for the decimal property 'OvertimeHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:21:47.127 +03:30 [WRN] No store type was specified for the decimal property 'WorkedHours' on entity type 'PayrollCycle'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-10-16 23:21:47.288 +03:30 [DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.0' with options: None
+2025-10-16 23:21:47.298 +03:30 [DBG] Creating DbConnection.
+2025-10-16 23:21:47.341 +03:30 [DBG] Created DbConnection. (39ms).
+2025-10-16 23:21:47.347 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.030 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.036 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:21:48.043 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (4ms).
+2025-10-16 23:21:48.045 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (10ms).
+2025-10-16 23:21:48.052 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:21:48.087 +03:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:21:48.091 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.100 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (7ms).
+2025-10-16 23:21:48.103 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:21:48.103 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:21:48.104 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:21:48.104 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.105 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.106 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:21:48.157 +03:30 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:21:48.158 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.158 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.175 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.178 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.181 +03:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-16 23:21:48.181 +03:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-16 23:21:48.182 +03:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-16 23:21:48.182 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:21:48.198 +03:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-10-16 23:21:48.202 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.202 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.208 +03:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-16 23:21:48.208 +03:30 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:21:48.209 +03:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-16 23:21:48.209 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.209 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.210 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:21:48.226 +03:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+
+IF EXISTS
+    (SELECT *
+     FROM [sys].[objects] o
+     WHERE [o].[type] = 'U'
+     AND [o].[is_ms_shipped] = 0
+     AND NOT EXISTS (SELECT *
+         FROM [sys].[extended_properties] AS [ep]
+         WHERE [ep].[major_id] = [o].[object_id]
+             AND [ep].[minor_id] = 0
+             AND [ep].[class] = 1
+             AND [ep].[name] = N'microsoft_database_tools_support'
+    )
+)
+SELECT 1 ELSE SELECT 0
+2025-10-16 23:21:48.226 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.226 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.283 +03:30 [DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()'
+2025-10-16 23:21:48.462 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Stores AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.507 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.508 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.508 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.509 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.509 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.510 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.522 +03:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Stores] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.534 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.535 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 10ms reading results.
+2025-10-16 23:21:48.536 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.536 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.537 +03:30 [DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()'
+2025-10-16 23:21:48.541 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Shifts AS s
+                WHERE Not(s.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.542 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.542 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.542 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.542 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.542 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.543 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.547 +03:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Shifts] AS [s]
+        WHERE [s].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.549 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.549 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 1ms reading results.
+2025-10-16 23:21:48.550 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.550 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.552 +03:30 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()'
+2025-10-16 23:21:48.557 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Users AS u
+                WHERE Not(u.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.557 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.558 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.558 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.558 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.558 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.558 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.565 +03:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.565 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.565 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:21:48.566 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.566 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.567 +03:30 [DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()'
+2025-10-16 23:21:48.570 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM Employees AS e
+                WHERE Not(e.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.570 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.571 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.571 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.571 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.571 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.571 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.576 +03:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Employees] AS [e]
+        WHERE [e].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.576 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.576 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:21:48.576 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.577 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.577 +03:30 [DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()'
+2025-10-16 23:21:48.581 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM PaymentScheduleRules AS p
+                WHERE Not(p.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.581 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.581 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.582 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.582 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.582 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.582 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.586 +03:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [PaymentScheduleRules] AS [p]
+        WHERE [p].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.587 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.587 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:21:48.587 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.587 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.588 +03:30 [DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()'
+2025-10-16 23:21:48.591 +03:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new SingleQueryingEnumerable<bool>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> 0
+            SELECT EXISTS (
+                SELECT 1
+                FROM AttendanceRecords AS a
+                WHERE Not(a.IsDeleted))), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2025-10-16 23:21:48.592 +03:30 [DBG] Opening connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.592 +03:30 [DBG] Opened connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.592 +03:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-16 23:21:48.592 +03:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.592 +03:30 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-16 23:21:48.592 +03:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.598 +03:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [AttendanceRecords] AS [a]
+        WHERE [a].[IsDeleted] = CAST(0 AS bit)) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-10-16 23:21:48.599 +03:30 [DBG] Closing data reader to 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.599 +03:30 [DBG] A data reader for 'ATDS_Dev' on server '(localdb)\mssqllocaldb' is being disposed after spending 0ms reading results.
+2025-10-16 23:21:48.599 +03:30 [DBG] Closing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.599 +03:30 [DBG] Closed connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb' (0ms).
+2025-10-16 23:21:48.601 +03:30 [DBG] 'AtdsDbContext' disposed.
+2025-10-16 23:21:48.603 +03:30 [DBG] Disposing connection to database 'ATDS_Dev' on server '(localdb)\mssqllocaldb'.
+2025-10-16 23:21:48.604 +03:30 [DBG] Disposed connection to database '' on server '' (1ms).
+2025-10-16 23:21:48.605 +03:30 [INF] Starting ATDS API
+2025-10-16 23:21:48.609 +03:30 [DBG] Hosting starting
+2025-10-16 23:21:48.622 +03:30 [INF] User profile is available. Using 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-16 23:21:48.631 +03:30 [DBG] Reading data from file 'C:\Users\administrator.BIG\AppData\Local\ASP.NET\DataProtection-Keys\key-a5e5e12b-6292-40ad-ad32-328b27d13461.xml'.
+2025-10-16 23:21:48.638 +03:30 [DBG] Found key {a5e5e12b-6292-40ad-ad32-328b27d13461}.
+2025-10-16 23:21:48.647 +03:30 [DBG] Considering key {a5e5e12b-6292-40ad-ad32-328b27d13461} with expiration date 2025-12-31 07:43:06Z as default key.
+2025-10-16 23:21:48.649 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-16 23:21:48.650 +03:30 [DBG] Decrypting secret element using Windows DPAPI.
+2025-10-16 23:21:48.652 +03:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2025-10-16 23:21:48.654 +03:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2025-10-16 23:21:48.655 +03:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2025-10-16 23:21:48.656 +03:30 [DBG] Using key {a5e5e12b-6292-40ad-ad32-328b27d13461} as the default key.
+2025-10-16 23:21:48.657 +03:30 [DBG] Key ring with default key {a5e5e12b-6292-40ad-ad32-328b27d13461} was loaded during application startup.
+2025-10-16 23:21:48.751 +03:30 [INF] Now listening on: https://localhost:53319
+2025-10-16 23:21:48.751 +03:30 [INF] Now listening on: http://localhost:53320
+2025-10-16 23:21:48.751 +03:30 [DBG] Loaded hosting startup assembly ATDS.API
+2025-10-16 23:21:48.752 +03:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-16 23:21:48.752 +03:30 [INF] Hosting environment: Development
+2025-10-16 23:21:48.752 +03:30 [INF] Content root path: C:\Source\ATDS\ATDS\src\ATDS.API
+2025-10-16 23:21:48.752 +03:30 [DBG] Hosting started
+2025-10-16 23:22:01.192 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" accepted.
+2025-10-16 23:22:01.193 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" started.
+2025-10-16 23:22:01.260 +03:30 [DBG] Connection 0HNGCTLSHQ26R established using the following protocol: "Tls13"
+2025-10-16 23:22:01.292 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger - null null
+2025-10-16 23:22:01.294 +03:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2025-10-16 23:22:01.317 +03:30 [DBG] No candidates found for the request path '/swagger'
+2025-10-16 23:22:01.318 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:22:01.338 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" completed keep alive response.
+2025-10-16 23:22:01.340 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger - 301 0 null 49.2942ms
+2025-10-16 23:22:01.343 +03:30 [INF] Request starting HTTP/1.1 GET https://localhost:53319/swagger/index.html - null null
+2025-10-16 23:22:01.344 +03:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2025-10-16 23:22:01.344 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:22:01.424 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" completed keep alive response.
+2025-10-16 23:22:01.425 +03:30 [INF] Request finished HTTP/1.1 GET https://localhost:53319/swagger/index.html - 200 null text/html;charset=utf-8 81.6244ms
+2025-10-16 23:22:01.801 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" reset.
+2025-10-16 23:22:01.802 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:22:01.803 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" disconnecting.
+2025-10-16 23:22:01.815 +03:30 [DBG] Connection id "0HNGCTLSHQ26R" stopped.
+2025-10-16 23:24:21.866 +03:30 [DBG] Connection id "0HNGCTLSHQ26S" accepted.
+2025-10-16 23:24:21.866 +03:30 [DBG] Connection id "0HNGCTLSHQ26S" received FIN.
+2025-10-16 23:24:21.866 +03:30 [DBG] Connection id "0HNGCTLSHQ26S" started.
+2025-10-16 23:24:21.869 +03:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2025-10-16 23:24:21.877 +03:30 [DBG] Connection id "0HNGCTLSHQ26S" stopped.
+2025-10-16 23:24:21.878 +03:30 [DBG] Connection id "0HNGCTLSHQ26S" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:24:22.714 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" accepted.
+2025-10-16 23:24:22.716 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" started.
+2025-10-16 23:24:22.750 +03:30 [DBG] Connection 0HNGCTLSHQ26T established using the following protocol: "Tls13"
+2025-10-16 23:24:22.828 +03:30 [INF] Request starting HTTP/2 GET https://localhost:53319/ - null null
+2025-10-16 23:24:22.828 +03:30 [DBG] No candidates found for the request path '/'
+2025-10-16 23:24:22.828 +03:30 [DBG] Request did not match any endpoints
+2025-10-16 23:24:22.830 +03:30 [DBG] The request path  does not match the path filter
+2025-10-16 23:24:22.866 +03:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2025-10-16 23:24:22.884 +03:30 [INF] Request finished HTTP/2 GET https://localhost:53319/ - 404 0 null 56.0791ms
+2025-10-16 23:24:22.885 +03:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:53319/, Response status code: 404
+2025-10-16 23:24:23.186 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" received FIN.
+2025-10-16 23:24:23.189 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" is closed. The last processed stream ID was 1.
+2025-10-16 23:24:23.189 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" sending FIN because: "The Socket transport's send loop completed gracefully."
+2025-10-16 23:24:23.189 +03:30 [DBG] The connection queue processing loop for 0HNGCTLSHQ26T completed.
+2025-10-16 23:24:23.191 +03:30 [DBG] Connection id "0HNGCTLSHQ26T" stopped.
