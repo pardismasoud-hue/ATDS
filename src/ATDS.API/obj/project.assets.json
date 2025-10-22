@@ -655,6 +655,22 @@
           "build/net8.0/Microsoft.EntityFrameworkCore.Design.props": {}
         }
       },
+      "Microsoft.EntityFrameworkCore.InMemory/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "8.0.0"
+        },
+        "compile": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.EntityFrameworkCore.Relational/8.0.0": {
         "type": "package",
         "dependencies": {
@@ -2970,6 +2986,20 @@
         "lib/net8.0/Microsoft.EntityFrameworkCore.Design.xml",
         "microsoft.entityframeworkcore.design.8.0.0.nupkg.sha512",
         "microsoft.entityframeworkcore.design.nuspec"
+      ]
+    },
+    "Microsoft.EntityFrameworkCore.InMemory/8.0.0": {
+      "sha512": "/pT9FOO0BxGSRscK/ekEb6TdiP3+nnyhPLElE1yuVG/QaZLaBAuM3RoywBHdIxWoFALaOS7ktXlKzuMX3khJ4A==",
+      "type": "package",
+      "path": "microsoft.entityframeworkcore.inmemory/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll",
+        "lib/net8.0/Microsoft.EntityFrameworkCore.InMemory.xml",
+        "microsoft.entityframeworkcore.inmemory.8.0.0.nupkg.sha512",
+        "microsoft.entityframeworkcore.inmemory.nuspec"
       ]
     },
     "Microsoft.EntityFrameworkCore.Relational/8.0.0": {
@@ -5478,6 +5508,7 @@
       "Microsoft.AspNetCore.Cors >= 2.3.0",
       "Microsoft.AspNetCore.OpenApi >= 8.0.0",
       "Microsoft.EntityFrameworkCore.Design >= 8.0.0",
+      "Microsoft.EntityFrameworkCore.InMemory >= 8.0.0",
       "Microsoft.Extensions.Configuration >= 8.0.0",
       "Serilog.AspNetCore >= 8.0.0",
       "Serilog.Sinks.Console >= 5.0.1",
@@ -5487,44 +5518,36 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\administrator.BIG\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "/home/ubuntu/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.API\\ATDS.API.csproj",
+      "projectUniqueName": "/workspace/src/ATDS.API/ATDS.API.csproj",
       "projectName": "ATDS.API",
-      "projectPath": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.API\\ATDS.API.csproj",
-      "packagesPath": "C:\\Users\\administrator.BIG\\.nuget\\packages\\",
-      "outputPath": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.API\\obj\\",
+      "projectPath": "/workspace/src/ATDS.API/ATDS.API.csproj",
+      "packagesPath": "/home/ubuntu/.nuget/packages/",
+      "outputPath": "/workspace/src/ATDS.API/obj/",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Source\\ATDS\\ATDS\\NuGet.Config",
-        "C:\\Users\\administrator.BIG\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "/workspace/NuGet.config",
+        "/home/ubuntu/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Core\\ATDS.Core.csproj": {
-              "projectPath": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Core\\ATDS.Core.csproj"
+            "/workspace/src/ATDS.Core/ATDS.Core.csproj": {
+              "projectPath": "/workspace/src/ATDS.Core/ATDS.Core.csproj"
             },
-            "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj": {
-              "projectPath": "C:\\Source\\ATDS\\ATDS\\src\\ATDS.Infrastructure\\ATDS.Infrastructure.csproj"
+            "/workspace/src/ATDS.Infrastructure/ATDS.Infrastructure.csproj": {
+              "projectPath": "/workspace/src/ATDS.Infrastructure/ATDS.Infrastructure.csproj"
             }
           }
         }
@@ -5576,6 +5599,10 @@
             "target": "Package",
             "version": "[8.0.0, )"
           },
+          "Microsoft.EntityFrameworkCore.InMemory": {
+            "target": "Package",
+            "version": "[8.0.0, )"
+          },
           "Microsoft.Extensions.Configuration": {
             "target": "Package",
             "version": "[8.0.0, )"
@@ -5620,7 +5647,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.414/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/home/ubuntu/.dotnet/sdk/8.0.415/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

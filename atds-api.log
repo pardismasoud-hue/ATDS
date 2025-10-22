@@ -1,0 +1,1060 @@
+[17:28:57 DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"] {"EventId": {"Id": 12, "Name": "RegisteredModelBinderProviders"}, "SourceContext": "Microsoft.AspNetCore.Mvc.ModelBinding.ModelBinderFactory"}
+[17:28:57 DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+[17:28:57 DBG] An 'IServiceProvider' was created for internal use by Entity Framework. {"EventId": {"Id": 10401, "Name": "Microsoft.EntityFrameworkCore.Infrastructure.ServiceProviderCreated"}, "SourceContext": "Microsoft.EntityFrameworkCore.Infrastructure"}
+[17:28:57 DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+[17:28:58 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+[17:28:58 DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.InMemory:8.0.0' with options: StoreName=ATDS_Dev  {"EventId": {"Id": 10403, "Name": "Microsoft.EntityFrameworkCore.Infrastructure.ContextInitialized"}, "SourceContext": "Microsoft.EntityFrameworkCore.Infrastructure"}
+[17:28:58 DBG] Entity Framework Core 8.0.0 initialized 'AtdsDbContext' using provider 'Microsoft.EntityFrameworkCore.InMemory:8.0.0' with options: StoreName=ATDS_Dev 
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'AttendanceRecord' as the properties are already covered by the index {'EmployeeId', 'Timestamp'}.
+[17:28:58 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'UserId'} was not created on entity type 'AuditLog' as the properties are already covered by the index {'UserId', 'Timestamp'}.
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'Employee' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'EmployeeShift' as the properties are already covered by the index {'EmployeeId', 'ShiftId', 'StartDate'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'LeavePermit' as the properties are already covered by the index {'EmployeeId', 'StartDateTime', 'EndDateTime'}.
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'EmployeeId'} was not created on entity type 'PayrollCycle' as the properties are already covered by the index {'EmployeeId', 'CycleStartDate', 'CycleEndDate'}.
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}. {"EventId": {"Id": 10601, "Name": "Microsoft.EntityFrameworkCore.Model.RedundantIndexRemoved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Model"}
+[17:28:58 DBG] The index {'StoreId'} was not created on entity type 'User' as the properties are already covered by the index {'StoreId', 'IsActive'}.
+[17:28:58 INF] Saved 0 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:58 INF] Saved 0 entities to in-memory store.
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<Store>()
+    .Any()'
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Store)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Store.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Store)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Store.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Store.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Store' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:28:59 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] The unchanged property 'Store.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:28:59 INF] Saved 3 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 INF] Saved 3 entities to in-memory store.
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] An entity of type 'Store' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] SaveChanges completed for 'AtdsDbContext' with 3 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 DBG] SaveChanges completed for 'AtdsDbContext' with 3 entities written to the database.
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<Shift>()
+    .Any()'
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Shift)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Shift.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Shift)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Shift.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Shift.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Shift.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Shift' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Shift' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Shift.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] 'AtdsDbContext' generated a value for the property 'Shift.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Shift' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] Context 'AtdsDbContext' started tracking 'Shift' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:28:59 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:28:59 DBG] The unchanged property 'Shift.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] The unchanged property 'Shift.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:28:59 DBG] The unchanged property 'Shift.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] The unchanged property 'Shift.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:28:59 INF] Saved 2 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 INF] Saved 2 entities to in-memory store.
+[17:28:59 DBG] An entity of type 'Shift' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] An entity of type 'Shift' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] An entity of type 'Shift' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:28:59 DBG] An entity of type 'Shift' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:28:59 DBG] SaveChanges completed for 'AtdsDbContext' with 2 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:28:59 DBG] SaveChanges completed for 'AtdsDbContext' with 2 entities written to the database.
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Compiling query expression: 
+'DbSet<User>()
+    .Any()'
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: User)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 7, 
+                property: Property: User.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:28:59 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: User)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 7, 
+                property: Property: User.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:29:00 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:00 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:00 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:00 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'User.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'User.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'User' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'User.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 INF] Saved 3 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 INF] Saved 3 entities to in-memory store.
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'User' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 3 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 3 entities written to the database.
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Any()'
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Employee)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 11, 
+                property: Property: Employee.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: Employee)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 11, 
+                property: Property: Employee.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'Employee.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'Employee.Store' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'Employee' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'Employee.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 INF] Saved 5 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 INF] Saved 5 entities to in-memory store.
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'Employee' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 5 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 5 entities written to the database.
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<PaymentScheduleRule>()
+    .Any()'
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: PaymentScheduleRule)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: PaymentScheduleRule.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: PaymentScheduleRule)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: PaymentScheduleRule.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'PaymentScheduleRule.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'PaymentScheduleRule.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'PaymentScheduleRule' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'PaymentScheduleRule' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] The unchanged property 'PaymentScheduleRule.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'PaymentScheduleRule.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 INF] Saved 1 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 INF] Saved 1 entities to in-memory store.
+[17:29:01 DBG] An entity of type 'PaymentScheduleRule' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'PaymentScheduleRule' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 1 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 1 entities written to the database.
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<AttendanceRecord>()
+    .Any()'
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: AttendanceRecord)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 6, 
+                property: Property: AttendanceRecord.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleAsync<bool>(
+    asyncEnumerable: new QueryingEnumerable<bool>(
+        queryContext, 
+        new ResultEnumerable(() => new ValueBuffer(new object[]{ (object)InMemoryShapedQueryCompilingExpressionVisitor.Table(
+            queryContext: queryContext, 
+            entityType: EntityType: AttendanceRecord)
+            .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 6, 
+                property: Property: AttendanceRecord.IsDeleted (bool) Required)))
+            .Any() })), 
+        Func<QueryContext, ValueBuffer, bool>, 
+        ATDS.Infrastructure.Data.AtdsDbContext, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Take(__p_0)' {"EventId": {"Id": 10111, "Name": "Microsoft.EntityFrameworkCore.Query.QueryCompilationStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Compiling query expression: 
+'DbSet<Employee>()
+    .Take(__p_0)'
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => new QueryingEnumerable<Employee>(
+    queryContext, 
+    InMemoryShapedQueryCompilingExpressionVisitor.Table(
+        queryContext: queryContext, 
+        entityType: EntityType: Employee)
+        .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+            valueBuffer: valueBuffer, 
+            index: 11, 
+            property: Property: Employee.IsDeleted (bool) Required)))
+        .Take(InMemoryExpressionTranslatingExpressionVisitor.GetParameterValue<int>(
+            queryContext: queryContext, 
+            parameterName: "__p_0"))
+        .Select(valueBuffer => new ValueBuffer(new object[]
+        { 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int>(
+                valueBuffer: valueBuffer, 
+                index: 0, 
+                property: Property: Employee.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 1, 
+                property: Property: Employee.BaseSalary (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 2, 
+                property: Property: Employee.BonusPercent (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 3, 
+                property: Property: Employee.ChildAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime>(
+                valueBuffer: valueBuffer, 
+                index: 4, 
+                property: Property: Employee.CreatedAt (DateTime) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime?>(
+                valueBuffer: valueBuffer, 
+                index: 5, 
+                property: Property: Employee.DeletedAt (DateTime?)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int?>(
+                valueBuffer: valueBuffer, 
+                index: 6, 
+                property: Property: Employee.DeletedBy (int?)), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 7, 
+                property: Property: Employee.EmployeeCode (string) Required Index MaxLength(50)), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Employee.FirstName (string) Required MaxLength(100)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime>(
+                valueBuffer: valueBuffer, 
+                index: 9, 
+                property: Property: Employee.HireDate (DateTime) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 10, 
+                property: Property: Employee.IsActive (bool) Required Index), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 11, 
+                property: Property: Employee.IsDeleted (bool) Required), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 12, 
+                property: Property: Employee.LastName (string) Required MaxLength(100)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 13, 
+                property: Property: Employee.LunchAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 14, 
+                property: Property: Employee.OtherPercent (decimal) Required), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 15, 
+                property: Property: Employee.Ssn (string) Index MaxLength(50)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int>(
+                valueBuffer: valueBuffer, 
+                index: 16, 
+                property: Property: Employee.StoreId (int) Required FK Index), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 17, 
+                property: Property: Employee.TransportationAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime?>(
+                valueBuffer: valueBuffer, 
+                index: 18, 
+                property: Property: Employee.UpdatedAt (DateTime?)) 
+        })), 
+    Func<QueryContext, ValueBuffer, Employee>, 
+    ATDS.Infrastructure.Data.AtdsDbContext, 
+    False, 
+    True
+)' {"EventId": {"Id": 10107, "Name": "Microsoft.EntityFrameworkCore.Query.QueryExecutionPlanned"}, "SourceContext": "Microsoft.EntityFrameworkCore.Query"}
+[17:29:01 DBG] Generated query execution expression: 
+'queryContext => new QueryingEnumerable<Employee>(
+    queryContext, 
+    InMemoryShapedQueryCompilingExpressionVisitor.Table(
+        queryContext: queryContext, 
+        entityType: EntityType: Employee)
+        .Where(valueBuffer => !(ExpressionExtensions.ValueBufferTryReadValue<bool>(
+            valueBuffer: valueBuffer, 
+            index: 11, 
+            property: Property: Employee.IsDeleted (bool) Required)))
+        .Take(InMemoryExpressionTranslatingExpressionVisitor.GetParameterValue<int>(
+            queryContext: queryContext, 
+            parameterName: "__p_0"))
+        .Select(valueBuffer => new ValueBuffer(new object[]
+        { 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int>(
+                valueBuffer: valueBuffer, 
+                index: 0, 
+                property: Property: Employee.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 1, 
+                property: Property: Employee.BaseSalary (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 2, 
+                property: Property: Employee.BonusPercent (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 3, 
+                property: Property: Employee.ChildAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime>(
+                valueBuffer: valueBuffer, 
+                index: 4, 
+                property: Property: Employee.CreatedAt (DateTime) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime?>(
+                valueBuffer: valueBuffer, 
+                index: 5, 
+                property: Property: Employee.DeletedAt (DateTime?)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int?>(
+                valueBuffer: valueBuffer, 
+                index: 6, 
+                property: Property: Employee.DeletedBy (int?)), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 7, 
+                property: Property: Employee.EmployeeCode (string) Required Index MaxLength(50)), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 8, 
+                property: Property: Employee.FirstName (string) Required MaxLength(100)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime>(
+                valueBuffer: valueBuffer, 
+                index: 9, 
+                property: Property: Employee.HireDate (DateTime) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 10, 
+                property: Property: Employee.IsActive (bool) Required Index), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<bool>(
+                valueBuffer: valueBuffer, 
+                index: 11, 
+                property: Property: Employee.IsDeleted (bool) Required), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 12, 
+                property: Property: Employee.LastName (string) Required MaxLength(100)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 13, 
+                property: Property: Employee.LunchAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 14, 
+                property: Property: Employee.OtherPercent (decimal) Required), 
+            ExpressionExtensions.ValueBufferTryReadValue<string>(
+                valueBuffer: valueBuffer, 
+                index: 15, 
+                property: Property: Employee.Ssn (string) Index MaxLength(50)), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<int>(
+                valueBuffer: valueBuffer, 
+                index: 16, 
+                property: Property: Employee.StoreId (int) Required FK Index), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<decimal>(
+                valueBuffer: valueBuffer, 
+                index: 17, 
+                property: Property: Employee.TransportationAllowance (decimal) Required), 
+            (object)ExpressionExtensions.ValueBufferTryReadValue<DateTime?>(
+                valueBuffer: valueBuffer, 
+                index: 18, 
+                property: Property: Employee.UpdatedAt (DateTime?)) 
+        })), 
+    Func<QueryContext, ValueBuffer, Employee>, 
+    ATDS.Infrastructure.Data.AtdsDbContext, 
+    False, 
+    True
+)'
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10808, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ValueGenerated"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] 'AtdsDbContext' generated a value for the property 'AttendanceRecord.Id'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10805, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.ReferenceChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The navigation 'AttendanceRecord.Employee' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10806, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StartedTracking"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] Context 'AtdsDbContext' started tracking 'AttendanceRecord' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10004, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'. {"EventId": {"Id": 10800, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesStarting"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges starting for 'AtdsDbContext'.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values. {"EventId": {"Id": 10802, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.PropertyChangeDetected"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] The unchanged property 'AttendanceRecord.CreatedAt' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'. {"EventId": {"Id": 10801, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.DetectChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] DetectChanges completed for 'AtdsDbContext'.
+[17:29:01 INF] Saved 30 entities to in-memory store. {"EventId": {"Id": 30100, "Name": "Microsoft.EntityFrameworkCore.Update.ChangesSaved"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 INF] Saved 30 entities to in-memory store.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values. {"EventId": {"Id": 10807, "Name": "Microsoft.EntityFrameworkCore.ChangeTracking.StateChanged"}, "SourceContext": "Microsoft.EntityFrameworkCore.ChangeTracking"}
+[17:29:01 DBG] An entity of type 'AttendanceRecord' tracked by 'AtdsDbContext' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 30 entities written to the database. {"EventId": {"Id": 10005, "Name": "Microsoft.EntityFrameworkCore.Update.SaveChangesCompleted"}, "SourceContext": "Microsoft.EntityFrameworkCore.Update"}
+[17:29:01 DBG] SaveChanges completed for 'AtdsDbContext' with 30 entities written to the database.
+[17:29:01 DBG] 'AtdsDbContext' disposed. {"EventId": {"Id": 10407, "Name": "Microsoft.EntityFrameworkCore.Infrastructure.ContextDisposed"}, "SourceContext": "Microsoft.EntityFrameworkCore.Infrastructure"}
+[17:29:01 DBG] 'AtdsDbContext' disposed.
+[17:29:01 INF] Starting ATDS API {}
+[17:29:01 INF] Starting ATDS API
+[17:29:01 DBG] Hosting starting {"EventId": {"Id": 1, "Name": "Starting"}, "SourceContext": "Microsoft.Extensions.Hosting.Internal.Host"}
+[17:29:01 DBG] Hosting starting
+[17:29:01 INF] User profile is available. Using '/home/ubuntu/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest. {"EventId": {"Id": 62, "Name": "UsingProfileAsKeyRepository"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[17:29:01 INF] User profile is available. Using '/home/ubuntu/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+[17:29:01 DBG] Reading data from file '/home/ubuntu/.aspnet/DataProtection-Keys/key-5c5b3d67-d328-402e-95d3-9689223fdd70.xml'. {"EventId": {"Id": 37, "Name": "ReadingDataFromFile"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository"}
+[17:29:01 DBG] Reading data from file '/home/ubuntu/.aspnet/DataProtection-Keys/key-5c5b3d67-d328-402e-95d3-9689223fdd70.xml'.
+[17:29:01 DBG] Found key {5c5b3d67-d328-402e-95d3-9689223fdd70}. {"EventId": {"Id": 18, "Name": "FoundKey"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager"}
+[17:29:01 DBG] Found key {5c5b3d67-d328-402e-95d3-9689223fdd70}.
+[17:29:01 DBG] Considering key {5c5b3d67-d328-402e-95d3-9689223fdd70} with expiration date 2026-01-20 17:26:37Z as default key. {"EventId": {"Id": 13, "Name": "ConsideringKeyWithExpirationDateAsDefaultKey"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver"}
+[17:29:01 DBG] Considering key {5c5b3d67-d328-402e-95d3-9689223fdd70} with expiration date 2026-01-20 17:26:37Z as default key.
+[17:29:01 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60 {"SourceContext": "Microsoft.AspNetCore.DataProtection.TypeForwardingActivator"}
+[17:29:01 DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+[17:29:01 DBG] Using managed symmetric algorithm 'System.Security.Cryptography.Aes'. {"EventId": {"Id": 11, "Name": "UsingManagedSymmetricAlgorithm"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ManagedAuthenticatedEncryptorFactory"}
+[17:29:01 DBG] Using managed symmetric algorithm 'System.Security.Cryptography.Aes'.
+[17:29:01 DBG] Using managed keyed hash algorithm 'System.Security.Cryptography.HMACSHA256'. {"EventId": {"Id": 10, "Name": "UsingManagedKeyedHashAlgorithm"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ManagedAuthenticatedEncryptorFactory"}
+[17:29:01 DBG] Using managed keyed hash algorithm 'System.Security.Cryptography.HMACSHA256'.
+[17:29:01 DBG] Using key {5c5b3d67-d328-402e-95d3-9689223fdd70} as the default key. {"EventId": {"Id": 2, "Name": "UsingKeyAsDefaultKey"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingProvider"}
+[17:29:01 DBG] Using key {5c5b3d67-d328-402e-95d3-9689223fdd70} as the default key.
+[17:29:01 DBG] Key ring with default key {5c5b3d67-d328-402e-95d3-9689223fdd70} was loaded during application startup. {"EventId": {"Id": 65, "Name": "KeyRingWasLoadedOnStartup"}, "SourceContext": "Microsoft.AspNetCore.DataProtection.Internal.DataProtectionHostedService"}
+[17:29:01 DBG] Key ring with default key {5c5b3d67-d328-402e-95d3-9689223fdd70} was loaded during application startup.
+[17:29:01 INF] Now listening on: http://0.0.0.0:53319 {"EventId": {"Id": 14, "Name": "ListeningOnAddress"}, "SourceContext": "Microsoft.Hosting.Lifetime"}
+[17:29:01 INF] Now listening on: http://0.0.0.0:53319
+[17:29:01 DBG] Loaded hosting startup assembly ATDS.API {"EventId": {"Id": 13, "Name": "HostingStartupAssemblyLoaded"}, "SourceContext": "Microsoft.AspNetCore.Hosting.Diagnostics"}
+[17:29:01 DBG] Loaded hosting startup assembly ATDS.API
+[17:29:01 INF] Application started. Press Ctrl+C to shut down. {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[17:29:01 INF] Application started. Press Ctrl+C to shut down.
+[17:29:01 INF] Hosting environment: Development {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[17:29:01 INF] Hosting environment: Development
+[17:29:01 INF] Content root path: /workspace/src/ATDS.API {"SourceContext": "Microsoft.Hosting.Lifetime"}
+[17:29:01 INF] Content root path: /workspace/src/ATDS.API
+[17:29:01 DBG] Hosting started {"EventId": {"Id": 2, "Name": "Started"}, "SourceContext": "Microsoft.Extensions.Hosting.Internal.Host"}
+[17:29:01 DBG] Hosting started
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" accepted. {"EventId": {"Id": 39, "Name": "ConnectionAccepted"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" accepted.
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" started. {"EventId": {"Id": 1, "Name": "ConnectionStart"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" started.
+[17:29:07 INF] Request starting HTTP/1.1 GET http://localhost:53319/swagger - null null {"EventId": {"Id": 1}, "SourceContext": "Microsoft.AspNetCore.Hosting.Diagnostics", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger", "ConnectionId": "0HNGHI20J03B5"}
+[17:29:07 INF] Request starting HTTP/1.1 GET http://localhost:53319/swagger - null null
+[17:29:07 DBG] Wildcard detected, all requests with hosts will be allowed. {"EventId": {"Name": "WildcardDetected"}, "SourceContext": "Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger", "ConnectionId": "0HNGHI20J03B5"}
+[17:29:07 DBG] Wildcard detected, all requests with hosts will be allowed.
+[17:29:07 DBG] No candidates found for the request path '/swagger' {"EventId": {"Id": 1000, "Name": "CandidatesNotFound"}, "SourceContext": "Microsoft.AspNetCore.Routing.Matching.DfaMatcher", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger", "ConnectionId": "0HNGHI20J03B5"}
+[17:29:07 DBG] No candidates found for the request path '/swagger'
+[17:29:07 DBG] Request did not match any endpoints {"EventId": {"Id": 2, "Name": "MatchFailure"}, "SourceContext": "Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger", "ConnectionId": "0HNGHI20J03B5"}
+[17:29:07 DBG] Request did not match any endpoints
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" completed keep alive response. {"EventId": {"Id": 9, "Name": "ConnectionKeepAlive"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Connections", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" completed keep alive response.
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" received FIN. {"EventId": {"Id": 6, "Name": "ConnectionReadFin"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" received FIN.
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" sending FIN because: "The Socket transport's send loop completed gracefully." {"EventId": {"Id": 7, "Name": "ConnectionWriteFin"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" sending FIN because: "The Socket transport's send loop completed gracefully."
+[17:29:07 INF] Request finished HTTP/1.1 GET http://localhost:53319/swagger - 301 0 null 98.8898ms {"EventId": {"Id": 2}, "SourceContext": "Microsoft.AspNetCore.Hosting.Diagnostics", "RequestId": "0HNGHI20J03B5:00000001", "RequestPath": "/swagger", "ConnectionId": "0HNGHI20J03B5"}
+[17:29:07 INF] Request finished HTTP/1.1 GET http://localhost:53319/swagger - 301 0 null 98.8898ms
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" disconnecting. {"EventId": {"Id": 10, "Name": "ConnectionDisconnect"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" disconnecting.
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" stopped. {"EventId": {"Id": 2, "Name": "ConnectionStop"}, "SourceContext": "Microsoft.AspNetCore.Server.Kestrel.Connections"}
+[17:29:07 DBG] Connection id "0HNGHI20J03B5" stopped.
