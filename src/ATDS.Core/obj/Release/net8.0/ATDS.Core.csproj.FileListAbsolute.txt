@@ -1,0 +1,12 @@
+/workspace/src/ATDS.Core/bin/Release/net8.0/ATDS.Core.deps.json
+/workspace/src/ATDS.Core/bin/Release/net8.0/ATDS.Core.dll
+/workspace/src/ATDS.Core/bin/Release/net8.0/ATDS.Core.pdb
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.AssemblyInfoInputs.cache
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.AssemblyInfo.cs
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.csproj.CoreCompileInputs.cache
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.sourcelink.json
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.dll
+/workspace/src/ATDS.Core/obj/Release/net8.0/refint/ATDS.Core.dll
+/workspace/src/ATDS.Core/obj/Release/net8.0/ATDS.Core.pdb
+/workspace/src/ATDS.Core/obj/Release/net8.0/ref/ATDS.Core.dll

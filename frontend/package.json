@@ -25,7 +25,7 @@
     "web-vitals": "^3.5.0"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "chmod +x node_modules/.bin/react-scripts && react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
@@ -53,5 +53,5 @@
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^14.5.1"
   },
-  "proxy": "https://localhost:53319"
+  "proxy": "http://localhost:53319"
 }
